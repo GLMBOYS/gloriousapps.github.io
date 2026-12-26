@@ -49,66 +49,211 @@
     <link rel="stylesheet" href="../apps.css" />
   </head>
   <body>
+    <div class="scanline-layer" aria-hidden="true"></div>
+
+    <!-- Top Telemetry & Status Bar -->
+    <aside class="telemetry-ticker" aria-hidden="true">
+      <div class="ticker-left">
+        <span class="status-badge">
+          <span class="status-pulse"></span>
+          <span class="t-tr">HGA v2.0.0</span>
+          <span class="t-en">HGA v2.0.0</span>
+        </span>
+        <span class="ticker-coords t-tr">KONUM: İSTANBUL (TR)</span>
+        <span class="ticker-coords t-en">LOCATION: ISTANBUL (TR)</span>
+        <span class="ticker-coords t-tr">HEDEF: ANDROID 15+</span>
+        <span class="ticker-coords t-en">TARGET: ANDROID 15+</span>
+      </div>
+      <div class="ticker-right">
+        <span class="ticker-coords t-tr">YEREL DERLEME</span>
+        <span class="ticker-coords t-en">LOCAL BUILD</span>
+        <span class="ticker-coords">HOST: GLMBOYS.TR</span>
+      </div>
+    </aside>
+
+    <!-- Main Navigation Header -->
     <header class="site-header">
-      <a class="brand" href="../../"><img class="brand-logo" src="../../assets/glmboys-mark.png" alt="" width="36" height="36" />GLMBOYS</a>
-      <nav aria-label="Android">
-        <a href="../">Android</a>
-        <a href="../mtz-suite/">MTZ Suite</a>
-        <a href="../gestures-activator/" aria-current="page">Gestures Activator</a>
+      <a class="brand" href="../../" data-label-tr="GLMBOYS Ana Sayfa" data-label-en="GLMBOYS home" aria-label="GLMBOYS Ana Sayfa">
+        <div class="brand-logo-wrap">
+          <img class="brand-logo" src="../../assets/glmboys-mark.png" alt="" width="36" height="36" />
+        </div>
+        <span>GLMBOYS</span>
+        <span class="brand-badge">TOOLING LAB</span>
+      </a>
+
+      <nav data-label-tr="Ana Navigasyon" data-label-en="Main navigation" aria-label="Ana Navigasyon">
+        <ul class="nav-menu">
+          <li>
+            <a href="#apps"><span class="nav-idx">[01]</span>
+              <span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span>
+            </a>
+          </li>
+          <li>
+            <a href="#architecture"><span class="nav-idx">[02]</span>
+              <span class="t-tr">UYUMLULUK</span><span class="t-en">COMPATIBILITY</span>
+            </a>
+          </li>
+          <li>
+            <a href="#connect"><span class="nav-idx">[03]</span>
+              <span class="t-tr">KONSOL</span><span class="t-en">CONSOLE</span>
+            </a>
+          </li>
+        </ul>
       </nav>
-      <div class="lang-switch" role="group" data-label-tr="Dil seçimi" data-label-en="Language selection" aria-label="Dil seçimi">
+
+      <div class="header-action">
+        <div class="lang-switch" role="group" data-label-tr="Dil seçimi" data-label-en="Language selection" aria-label="Dil seçimi">
           <button type="button" data-lang-set="tr" aria-pressed="true">TR</button>
           <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
         </div>
+        <a class="btn-gateway" aria-label="Android" href="../">
+          <span aria-hidden="true">←</span>
+          <span class="t-tr">ANDROID</span>
+          <span class="t-en">ANDROID</span>
+        </a>
+        <a class="btn-terminal" href="#connect">
+          <span>&gt;_</span>
+          <span class="t-tr">İLETİŞİME GEÇ ↓</span>
+          <span class="t-en">GET IN TOUCH ↓</span>
+        </a>
+      </div>
     </header>
+
     <main id="top">
-      <section class="intro">
-        <img class="product-icon" src="../../assets/gestures-activator-icon.png" alt="" width="160" height="160" />
-        <div>
-          <div class="label">ANDROID / HYPEROS</div>
-          <h1>Gestures Activator</h1>
-          <div class="spec"><span>v2.0.0</span> Android 15+  · HyperOS 3 / 4</div>
-          <p><span class="t-tr">HyperOS 3 ve 4’te üçüncü taraf başlatıcılarla tam ekran hareketlerini kullanın. Ekran kenarlarına kendi kısayollarınızı atayın.</span><span class="t-en">Use full-screen gestures with third-party launchers on HyperOS 3 and 4. Assign your own shortcuts to the screen edges.</span></p>
+      <section class="hero-workbench">
+        <div class="hero-content corner-bracket">
+          <p class="hero-sys-tag">ANDROID // HYPEROS / HGA</p>
+          <h1 class="hero-title">Gestures <span class="neon-text">Activator</span></h1>
+          <p class="hero-desc"><span class="t-tr">HyperOS 3 ve 4’te üçüncü taraf başlatıcılarla tam ekran hareketlerini kullanın. Ekran kenarlarına kendi kısayollarınızı atayın.</span><span class="t-en">Use full-screen gestures with third-party launchers on HyperOS 3 and 4. Assign your own shortcuts to the screen edges.</span></p>
+          <div class="hero-tech-pills">
+            <span class="tech-tag highlight"><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></span>
+            <span class="tech-tag">v2.0.0</span>
+          </div>
+          <div class="hero-cta-group">
+            <a class="btn-primary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
+            <a class="btn-secondary" href="#architecture"><span class="t-tr">UYUMLULUK VE İZİNLER</span><span class="t-en">COMPATIBILITY &amp; PERMISSIONS</span> ↓</a>
+          </div>
+        </div>
+        <div class="hero-console-box" aria-hidden="true">
+          <div class="console-header">
+            <div class="console-dots">
+              <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+            </div>
+            <span class="console-title">glmboys@android: ~/gestures-activator</span>
+          </div>
+          <div class="app-art">
+            <img src="../../assets/gestures-activator-icon.png" width="152" height="152" alt="" />
+          </div>
+          <div class="console-body">
+            <div class="console-line"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --info</div>
+            <div class="console-output success">[LOCAL] Gestures Activator v2.0.0</div>
+            <div class="console-output">├─ Android 15+ · API 35</div>
+            <div class="console-output cyan">└─ HyperOS 3 / 4 · ADB + Accessibility</div>
+            <div class="console-line"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+          </div>
         </div>
       </section>
-      <section class="tiles" id="apps">
-        <article>
-          <div class="label">01 //</div>
-          <h2><span class="t-tr">Yedi hareket bölgesi</span><span class="t-en">Seven gesture zones</span></h2>
-          <p><span class="t-tr">Alt çizgiye ve ekranın iki yanındaki altı bölgeye kaydırma, bekleme ve basılı tutma hareketleri atayın.</span><span class="t-en">Assign swipe, pause and long-press actions to the bottom bar and six zones along the sides of the screen.</span></p>
-        </article>
-        <article>
-          <div class="label">02 //</div>
-          <h2><span class="t-tr">Canlı önizleme</span><span class="t-en">Live preview</span></h2>
-          <p><span class="t-tr">Yan bölgelerin genişliğini ve uzunluğunu, alt çizginin yüksekliğini ayarlarken değişiklikleri anında görün.</span><span class="t-en">Preview changes as you adjust the width and length of each side zone and the height of the bottom bar.</span></p>
-        </article>
-        <article>
-          <div class="label">03 //</div>
-          <h2><span class="t-tr">Gezinme</span><span class="t-en">Navigation</span></h2>
-          <p><span class="t-tr">Geri dönmek, ana ekrana gitmek veya son uygulamaları açmak için en rahat ulaştığınız bölgeleri seçin.</span><span class="t-en">Choose the zones within easiest reach for Back, Home and Recents.</span></p>
-        </article>
-        <article>
-          <div class="label">04 //</div>
-          <h2><span class="t-tr">Hızlı geçiş</span><span class="t-en">Quick switching</span></h2>
-          <p><span class="t-tr">Uygulamalar arasında geçiş yapmak için bir hareket belirleyin. Hareketler sistem eylemlerini tetikler. Geçiş animasyonları parmağınızı takip etmez.</span><span class="t-en">Set a gesture to switch between apps. Gestures trigger system actions. Transition animations do not track your finger.</span></p>
-        </article>
+
+      <section class="metrics-strip">
+        <div class="metric-item">
+          <div class="metric-val">Android <span class="accent">15+</span></div>
+          <div class="metric-label"><span class="t-tr">En düşük sürüm</span><span class="t-en">Minimum version</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">HyperOS <span class="accent">3 / 4</span></div>
+          <div class="metric-label"><span class="t-tr">Test edilen sürümler</span><span class="t-en">Tested versions</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val"><span class="accent">07</span></div>
+          <div class="metric-label"><span class="t-tr">Hareket bölgesi</span><span class="t-en">Gesture zones</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val"><span class="accent">ADB</span></div>
+          <div class="metric-label"><span class="t-tr">İlk yetkilendirme</span><span class="t-en">Initial permission</span></div>
+        </div>
       </section>
-      <section class="requirements">
-        <h2><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility and permissions</span></h2>
-        <p><span class="t-tr">Üçüncü taraf başlatıcılarda ADB üzerinden WRITE_SECURE_SETTINGS izni ve uygulamanın erişilebilirlik hizmeti gerekir. Root veya LSPosed gerekmez. Smart Launcher ile HyperOS 3 ve 4’te denendi. Uyumluluk başlatıcıya ve ROM sürümüne göre değişebilir.</span><span class="t-en">Third-party launchers require the WRITE_SECURE_SETTINGS permission via ADB and the app’s accessibility service. No root or LSPosed is required. Tested with Smart Launcher on HyperOS 3 and 4. Compatibility varies by launcher and ROM.</span></p>
+
+      <section class="architecture-section" id="apps">
+        <div class="section-hud-header">
+          <div>
+            <p class="section-label">// Gestures Activator</p>
+            <h2 class="section-heading-title"><span class="t-tr">Özellikler</span><span class="t-en">Features</span></h2>
+          </div>
+          <div class="section-hud-counter">HGA // v2.0.0</div>
+        </div>
+        <div class="arch-grid">
+          <article class="arch-item">
+            <p class="arch-num">HGA // 01</p>
+            <h3 class="arch-title"><span class="t-tr">Yedi hareket bölgesi</span><span class="t-en">Seven gesture zones</span></h3>
+            <p class="arch-desc"><span class="t-tr">Alt çizgiye ve ekranın iki yanındaki altı bölgeye kaydırma, bekleme ve basılı tutma hareketleri atayın.</span><span class="t-en">Assign swipe, pause and long-press actions to the bottom bar and six zones along the sides of the screen.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">HGA // 02</p>
+            <h3 class="arch-title"><span class="t-tr">Canlı önizleme</span><span class="t-en">Live preview</span></h3>
+            <p class="arch-desc"><span class="t-tr">Yan bölgelerin genişliğini ve uzunluğunu, alt çizginin yüksekliğini ayarlarken değişiklikleri anında görün.</span><span class="t-en">Preview changes as you adjust the width and length of each side zone and the height of the bottom bar.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">HGA // 03</p>
+            <h3 class="arch-title"><span class="t-tr">Gezinme</span><span class="t-en">Navigation</span></h3>
+            <p class="arch-desc"><span class="t-tr">Geri dönmek, ana ekrana gitmek veya son uygulamaları açmak için en rahat ulaştığınız bölgeleri seçin.</span><span class="t-en">Choose the zones within easiest reach for Back, Home and Recents.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">HGA // 04</p>
+            <h3 class="arch-title"><span class="t-tr">Hızlı geçiş</span><span class="t-en">Quick switching</span></h3>
+            <p class="arch-desc"><span class="t-tr">Uygulamalar arasında geçiş yapmak için bir hareket belirleyin. Hareketler sistem eylemlerini tetikler. Geçiş animasyonları parmağınızı takip etmez.</span><span class="t-en">Set a gesture to switch between apps. Gestures trigger system actions. Transition animations do not track your finger.</span></p>
+          </article>
+        </div>
+        <section id="architecture" class="arch-item">
+          <h2 class="arch-title"><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility and permissions</span></h2>
+          <p class="arch-desc"><span class="t-tr">Üçüncü taraf başlatıcılarda ADB üzerinden WRITE_SECURE_SETTINGS izni ve uygulamanın erişilebilirlik hizmeti gerekir. Root veya LSPosed gerekmez. Smart Launcher ile HyperOS 3 ve 4’te denendi. Uyumluluk başlatıcıya ve ROM sürümüne göre değişebilir.</span><span class="t-en">Third-party launchers require the WRITE_SECURE_SETTINGS permission via ADB and the app’s accessibility service. No root or LSPosed is required. Tested with Smart Launcher on HyperOS 3 and 4. Compatibility varies by launcher and ROM.</span></p>
+        </section>
       </section>
-      <section class="release" id="architecture">
-        <div class="label"><span class="t-tr">Kapalı kaynak · Yerel derleme</span><span class="t-en">Closed source · Local build</span></div>
-        <h2><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></h2>
-        <p><span class="t-tr">Yayın tarihi henüz belli değil. Mağaza bağlantısı hazır olduğunda burada paylaşılacak.</span><span class="t-en">No release date has been set. The store link will appear here when available.</span></p>
+
+      <section class="connect-section" id="connect">
+        <div class="terminal-connect-card">
+          <div class="terminal-top"><span>glmboys@system-core: ~ // HGA</span><span>STATUS: UPCOMING</span></div>
+          <div class="terminal-content-grid">
+            <div class="terminal-prompt-area">
+              <h2><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></h2>
+              <p><span class="t-tr">Yayın tarihi henüz belli değil. Mağaza bağlantısı hazır olduğunda burada paylaşılacak.</span><span class="t-en">No release date has been set. The store link will appear here when available.</span></p>
+              <div class="terminal-snippet"><code><span class="t-tr">Kapalı kaynak · Yerel derleme</span><span class="t-en">Closed source · Local build</span></code></div>
+            </div>
+            <div class="connect-buttons">
+              <a class="btn-connect telegram" href="https://t.me/Glorioustr">Telegram <span>@Glorioustr ↗</span></a>
+              <a class="btn-connect" href="mailto:admin@glmboys.tr"><span class="t-tr">E-posta</span><span class="t-en">Email</span> <span>admin@glmboys.tr ↗</span></a>
+              <a class="btn-connect" href="../mtz-suite/">MTZ Suite <span>→</span></a>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
-    <footer id="connect">
-      <a href="../">← <span class="t-tr">Android uygulamaları</span><span class="t-en">Android apps</span></a>
-      <a href="https://t.me/Glorioustr">Telegram ↗</a>
-      <a href="mailto:admin@glmboys.tr">admin@glmboys.tr</a>
-      <span>© 2026 Kadir Öztürk</span>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-left">
+        <a href="#top">GLMBOYS // Tooling Lab</a>
+        <span>•</span>
+        <span class="t-tr">© 2026 Kadir Öztürk. Tüm hakları saklıdır.</span>
+        <span class="t-en">© 2026 Kadir Öztürk. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="../../">
+          <span class="t-tr">Tüm Uygulamalar</span>
+          <span class="t-en">All Apps</span>
+        </a>
+        <span>•</span>
+        <a href="../#apps">
+          <span class="t-tr">Modüller</span>
+          <span class="t-en">Modules</span>
+        </a>
+        <span>•</span>
+        <a href="#top">
+          <span class="t-tr">Başa Dön ↑</span>
+          <span class="t-en">Back To Top ↑</span>
+        </a>
+      </div>
     </footer>
+
     <script src="../../i18n.js" defer></script>
   </body>
 </html>

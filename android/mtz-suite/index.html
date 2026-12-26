@@ -49,66 +49,211 @@
     <link rel="stylesheet" href="../apps.css" />
   </head>
   <body>
+    <div class="scanline-layer" aria-hidden="true"></div>
+
+    <!-- Top Telemetry & Status Bar -->
+    <aside class="telemetry-ticker" aria-hidden="true">
+      <div class="ticker-left">
+        <span class="status-badge">
+          <span class="status-pulse"></span>
+          <span class="t-tr">MTZ v1.0.0 (104)</span>
+          <span class="t-en">MTZ v1.0.0 (104)</span>
+        </span>
+        <span class="ticker-coords t-tr">KONUM: İSTANBUL (TR)</span>
+        <span class="ticker-coords t-en">LOCATION: ISTANBUL (TR)</span>
+        <span class="ticker-coords t-tr">HEDEF: ANDROID 8.0+</span>
+        <span class="ticker-coords t-en">TARGET: ANDROID 8.0+</span>
+      </div>
+      <div class="ticker-right">
+        <span class="ticker-coords t-tr">YEREL DERLEME</span>
+        <span class="ticker-coords t-en">LOCAL BUILD</span>
+        <span class="ticker-coords">HOST: GLMBOYS.TR</span>
+      </div>
+    </aside>
+
+    <!-- Main Navigation Header -->
     <header class="site-header">
-      <a class="brand" href="../../"><img class="brand-logo" src="../../assets/glmboys-mark.png" alt="" width="36" height="36" />GLMBOYS</a>
-      <nav aria-label="Android">
-        <a href="../">Android</a>
-        <a href="../mtz-suite/" aria-current="page">MTZ Suite</a>
-        <a href="../gestures-activator/">Gestures Activator</a>
+      <a class="brand" href="../../" data-label-tr="GLMBOYS Ana Sayfa" data-label-en="GLMBOYS home" aria-label="GLMBOYS Ana Sayfa">
+        <div class="brand-logo-wrap">
+          <img class="brand-logo" src="../../assets/glmboys-mark.png" alt="" width="36" height="36" />
+        </div>
+        <span>GLMBOYS</span>
+        <span class="brand-badge">TOOLING LAB</span>
+      </a>
+
+      <nav data-label-tr="Ana Navigasyon" data-label-en="Main navigation" aria-label="Ana Navigasyon">
+        <ul class="nav-menu">
+          <li>
+            <a href="#apps"><span class="nav-idx">[01]</span>
+              <span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span>
+            </a>
+          </li>
+          <li>
+            <a href="#architecture"><span class="nav-idx">[02]</span>
+              <span class="t-tr">UYUMLULUK</span><span class="t-en">COMPATIBILITY</span>
+            </a>
+          </li>
+          <li>
+            <a href="#connect"><span class="nav-idx">[03]</span>
+              <span class="t-tr">KONSOL</span><span class="t-en">CONSOLE</span>
+            </a>
+          </li>
+        </ul>
       </nav>
-      <div class="lang-switch" role="group" data-label-tr="Dil seçimi" data-label-en="Language selection" aria-label="Dil seçimi">
+
+      <div class="header-action">
+        <div class="lang-switch" role="group" data-label-tr="Dil seçimi" data-label-en="Language selection" aria-label="Dil seçimi">
           <button type="button" data-lang-set="tr" aria-pressed="true">TR</button>
           <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
         </div>
+        <a class="btn-gateway" aria-label="Android" href="../">
+          <span aria-hidden="true">←</span>
+          <span class="t-tr">ANDROID</span>
+          <span class="t-en">ANDROID</span>
+        </a>
+        <a class="btn-terminal" href="#connect">
+          <span>&gt;_</span>
+          <span class="t-tr">İLETİŞİME GEÇ ↓</span>
+          <span class="t-en">GET IN TOUCH ↓</span>
+        </a>
+      </div>
     </header>
+
     <main id="top">
-      <section class="intro">
-        <img class="product-icon" src="../../assets/mtz-suite-icon.png" alt="" width="160" height="160" />
-        <div>
-          <div class="label">ANDROID / HYPEROS</div>
-          <h1>MTZ Suite</h1>
-          <div class="spec"><span>v1.0.0 (104) · <span class="t-tr">Yakında</span><span class="t-en">Upcoming</span></span> Android 8.0+ </div>
-          <p><span class="t-tr">Farklı HyperOS temalarından simgeleri, yazı tiplerini ve kilit ekranlarını seçip kendi temanızı oluşturun.</span><span class="t-en">Mix icons, fonts and lock screens from different HyperOS themes to build your own.</span></p>
+      <section class="hero-workbench">
+        <div class="hero-content corner-bracket">
+          <p class="hero-sys-tag">ANDROID // HYPEROS / MTZ</p>
+          <h1 class="hero-title">MTZ <span class="neon-text">Suite</span></h1>
+          <p class="hero-desc"><span class="t-tr">Farklı HyperOS temalarından simgeleri, yazı tiplerini ve kilit ekranlarını seçip kendi temanızı oluşturun.</span><span class="t-en">Mix icons, fonts and lock screens from different HyperOS themes to build your own.</span></p>
+          <div class="hero-tech-pills">
+            <span class="tech-tag highlight"><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></span>
+            <span class="tech-tag">v1.0.0 (104) · <span class="t-tr">Yakında</span><span class="t-en">Upcoming</span></span>
+          </div>
+          <div class="hero-cta-group">
+            <a class="btn-primary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
+            <a class="btn-secondary" href="#architecture"><span class="t-tr">UYUMLULUK VE İZİNLER</span><span class="t-en">COMPATIBILITY &amp; PERMISSIONS</span> ↓</a>
+          </div>
+        </div>
+        <div class="hero-console-box" aria-hidden="true">
+          <div class="console-header">
+            <div class="console-dots">
+              <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+            </div>
+            <span class="console-title">glmboys@android: ~/mtz-suite</span>
+          </div>
+          <div class="app-art">
+            <img src="../../assets/mtz-suite-icon.png" width="152" height="152" alt="" />
+          </div>
+          <div class="console-body">
+            <div class="console-line"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --info</div>
+            <div class="console-output success">[UPCOMING] MTZ Suite v1.0.0 (104)</div>
+            <div class="console-output">├─ Android 8.0+ · API 26</div>
+            <div class="console-output cyan">└─ MTZ / BAK / OCR / WebDAV</div>
+            <div class="console-line"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+          </div>
         </div>
       </section>
-      <section class="tiles" id="apps">
-        <article>
-          <div class="label">01 //</div>
-          <h2><span class="t-tr">Tema kitaplığı</span><span class="t-en">Theme library</span></h2>
-          <p><span class="t-tr">Tek seferde beş MTZ paketi içe aktarın. Önizlemelere göz atın ve temaları başlığa veya dosya adına göre arayın.</span><span class="t-en">Import up to five MTZ packages at once. Browse previews and search by title or file name.</span></p>
-        </article>
-        <article>
-          <div class="label">02 //</div>
-          <h2><span class="t-tr">Temanı Oluştur</span><span class="t-en">Theme builder</span></h2>
-          <p><span class="t-tr">Bir temel tema seçin. Diğer paketlerden duvar kâğıdı, saat ve durum çubuğu ekleyip sonucu MTZ olarak dışa aktarın.</span><span class="t-en">Pick a base theme, add wallpaper, a clock and a status bar from other packages, then export the result as an MTZ file.</span></p>
-        </article>
-        <article>
-          <div class="label">03 //</div>
-          <h2><span class="t-tr">Cihazda çeviri</span><span class="t-en">On-device translation</span></h2>
-          <p><span class="t-tr">Dil modellerini indirdikten sonra tema metinlerini cihazınızda çevirin. Görsellerdeki Çince yazıları okumak için OCR seçeneğini açın.</span><span class="t-en">Download language models to translate theme text on your device. Enable OCR to read Chinese text in images.</span></p>
-        </article>
-        <article>
-          <div class="label">04 //</div>
-          <h2><span class="t-tr">Dönüştürme ve yedekleme</span><span class="t-en">Conversion and backup</span></h2>
-          <p><span class="t-tr">Desteklenen Xiaomi Temalar yedeklerini (.bak) MTZ’ye dönüştürün. Kitaplığınızı WebDAV ile yedekleyip geri yükleyin.</span><span class="t-en">Convert supported Xiaomi Themes backups (.bak) to MTZ. Back up and restore your library with WebDAV.</span></p>
-        </article>
+
+      <section class="metrics-strip">
+        <div class="metric-item">
+          <div class="metric-val">Android <span class="accent">8.0+</span></div>
+          <div class="metric-label"><span class="t-tr">En düşük sürüm</span><span class="t-en">Minimum version</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">MTZ <span class="accent">+ BAK</span></div>
+          <div class="metric-label"><span class="t-tr">Dosya biçimleri</span><span class="t-en">File formats</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val"><span class="accent">05</span></div>
+          <div class="metric-label"><span class="t-tr">Tek seferde içe aktarılabilen tema</span><span class="t-en">Themes per import</span></div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-val">Web<span class="accent">DAV</span></div>
+          <div class="metric-label"><span class="t-tr">Kitaplık yedekleme</span><span class="t-en">Library backup</span></div>
+        </div>
       </section>
-      <section class="requirements">
-        <h2><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility and permissions</span></h2>
-        <p><span class="t-tr">Kitaplık, çeviri ve tema oluşturma için ek yetki gerekmez. BAK dönüştürmek ve uyumlu cihazlarda tema uygulamak için Shizuku veya Shevery bağlantısı gerekir. Root zorunlu değildir.</span><span class="t-en">Browsing, translation and composition need no extra privileges. Converting BAK files and applying themes on compatible devices require Shizuku or Shevery. Root is optional.</span></p>
+
+      <section class="architecture-section" id="apps">
+        <div class="section-hud-header">
+          <div>
+            <p class="section-label">// MTZ Suite</p>
+            <h2 class="section-heading-title"><span class="t-tr">Özellikler</span><span class="t-en">Features</span></h2>
+          </div>
+          <div class="section-hud-counter">MTZ // v1.0.0 (104)</div>
+        </div>
+        <div class="arch-grid">
+          <article class="arch-item">
+            <p class="arch-num">MTZ // 01</p>
+            <h3 class="arch-title"><span class="t-tr">Tema kitaplığı</span><span class="t-en">Theme library</span></h3>
+            <p class="arch-desc"><span class="t-tr">Tek seferde beş MTZ paketi içe aktarın. Önizlemelere göz atın ve temaları başlığa veya dosya adına göre arayın.</span><span class="t-en">Import up to five MTZ packages at once. Browse previews and search by title or file name.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">MTZ // 02</p>
+            <h3 class="arch-title"><span class="t-tr">Temanı Oluştur</span><span class="t-en">Theme builder</span></h3>
+            <p class="arch-desc"><span class="t-tr">Bir temel tema seçin. Diğer paketlerden duvar kâğıdı, saat ve durum çubuğu ekleyip sonucu MTZ olarak dışa aktarın.</span><span class="t-en">Pick a base theme, add wallpaper, a clock and a status bar from other packages, then export the result as an MTZ file.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">MTZ // 03</p>
+            <h3 class="arch-title"><span class="t-tr">Cihazda çeviri</span><span class="t-en">On-device translation</span></h3>
+            <p class="arch-desc"><span class="t-tr">Dil modellerini indirdikten sonra tema metinlerini cihazınızda çevirin. Görsellerdeki Çince yazıları okumak için OCR seçeneğini açın.</span><span class="t-en">Download language models to translate theme text on your device. Enable OCR to read Chinese text in images.</span></p>
+          </article>
+          <article class="arch-item">
+            <p class="arch-num">MTZ // 04</p>
+            <h3 class="arch-title"><span class="t-tr">Dönüştürme ve yedekleme</span><span class="t-en">Conversion and backup</span></h3>
+            <p class="arch-desc"><span class="t-tr">Desteklenen Xiaomi Temalar yedeklerini (.bak) MTZ’ye dönüştürün. Kitaplığınızı WebDAV ile yedekleyip geri yükleyin.</span><span class="t-en">Convert supported Xiaomi Themes backups (.bak) to MTZ. Back up and restore your library with WebDAV.</span></p>
+          </article>
+        </div>
+        <section id="architecture" class="arch-item">
+          <h2 class="arch-title"><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility and permissions</span></h2>
+          <p class="arch-desc"><span class="t-tr">Kitaplık, çeviri ve tema oluşturma için ek yetki gerekmez. BAK dönüştürmek ve uyumlu cihazlarda tema uygulamak için Shizuku veya Shevery bağlantısı gerekir. Root zorunlu değildir.</span><span class="t-en">Browsing, translation and composition need no extra privileges. Converting BAK files and applying themes on compatible devices require Shizuku or Shevery. Root is optional.</span></p>
+        </section>
       </section>
-      <section class="release" id="architecture">
-        <div class="label"><span class="t-tr">Kapalı kaynak · Yerel derleme 1.0.0 (103)</span><span class="t-en">Closed source · Local build 1.0.0 (103)</span></div>
-        <h2><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></h2>
-        <p><span class="t-tr">Yayın tarihi henüz belli değil. Mağaza bağlantısı hazır olduğunda burada paylaşılacak.</span><span class="t-en">No release date has been set. The store link will appear here when available.</span></p>
+
+      <section class="connect-section" id="connect">
+        <div class="terminal-connect-card">
+          <div class="terminal-top"><span>glmboys@system-core: ~ // MTZ</span><span>STATUS: UPCOMING</span></div>
+          <div class="terminal-content-grid">
+            <div class="terminal-prompt-area">
+              <h2><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></h2>
+              <p><span class="t-tr">Yayın tarihi henüz belli değil. Mağaza bağlantısı hazır olduğunda burada paylaşılacak.</span><span class="t-en">No release date has been set. The store link will appear here when available.</span></p>
+              <div class="terminal-snippet"><code><span class="t-tr">Kapalı kaynak · Yerel derleme 1.0.0 (103)</span><span class="t-en">Closed source · Local build 1.0.0 (103)</span></code></div>
+            </div>
+            <div class="connect-buttons">
+              <a class="btn-connect telegram" href="https://t.me/Glorioustr">Telegram <span>@Glorioustr ↗</span></a>
+              <a class="btn-connect" href="mailto:admin@glmboys.tr"><span class="t-tr">E-posta</span><span class="t-en">Email</span> <span>admin@glmboys.tr ↗</span></a>
+              <a class="btn-connect" href="../gestures-activator/">Gestures Activator <span>→</span></a>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
-    <footer id="connect">
-      <a href="../">← <span class="t-tr">Android uygulamaları</span><span class="t-en">Android apps</span></a>
-      <a href="https://t.me/Glorioustr">Telegram ↗</a>
-      <a href="mailto:admin@glmboys.tr">admin@glmboys.tr</a>
-      <span>© 2026 Kadir Öztürk</span>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-left">
+        <a href="#top">GLMBOYS // Tooling Lab</a>
+        <span>•</span>
+        <span class="t-tr">© 2026 Kadir Öztürk. Tüm hakları saklıdır.</span>
+        <span class="t-en">© 2026 Kadir Öztürk. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="../../">
+          <span class="t-tr">Tüm Uygulamalar</span>
+          <span class="t-en">All Apps</span>
+        </a>
+        <span>•</span>
+        <a href="../#apps">
+          <span class="t-tr">Modüller</span>
+          <span class="t-en">Modules</span>
+        </a>
+        <span>•</span>
+        <a href="#top">
+          <span class="t-tr">Başa Dön ↑</span>
+          <span class="t-en">Back To Top ↑</span>
+        </a>
+      </div>
     </footer>
+
     <script src="../../i18n.js" defer></script>
   </body>
 </html>
