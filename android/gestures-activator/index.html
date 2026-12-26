@@ -130,11 +130,12 @@
             <span class="tech-tag">v2.0.0</span>
           </div>
           <div class="hero-cta-group">
-            <a class="btn-primary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
+            <a class="btn-primary watch" href="#promo">▶ <span class="t-tr">TANITIMI İZLE</span><span class="t-en">WATCH VIDEO</span> · 0:20</a>
+            <a class="btn-secondary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
             <a class="btn-secondary" href="#architecture"><span class="t-tr">UYUMLULUK VE İZİNLER</span><span class="t-en">COMPATIBILITY &amp; PERMISSIONS</span> ↓</a>
           </div>
         </div>
-        <div class="hero-console-box" aria-hidden="true">
+        <div class="hero-console-box" id="promo">
           <div class="console-header">
             <div class="console-dots">
               <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
@@ -142,9 +143,15 @@
             <span class="console-title">glmboys@android: ~/gestures-activator</span>
           </div>
           <div class="app-art">
-            <img src="../../assets/gestures-activator-icon.png" width="152" height="152" alt="" />
+            <video controls playsinline preload="none" width="1080" height="1920"
+              aria-label="Gestures Activator tanıtım videosu"
+              data-label-tr="Gestures Activator tanıtım videosu" data-label-en="Gestures Activator promo video"
+              poster="../../assets/gestures-activator/promo-tr.jpg"
+              data-poster-tr="../../assets/gestures-activator/promo-tr.jpg" data-poster-en="../../assets/gestures-activator/promo-en.jpg"
+              src="../../assets/gestures-activator/promo-tr.mp4"
+              data-src-tr="../../assets/gestures-activator/promo-tr.mp4" data-src-en="../../assets/gestures-activator/promo-en.mp4"></video>
           </div>
-          <div class="console-body">
+          <div class="console-body" aria-hidden="true">
             <div class="console-line"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --info</div>
             <div class="console-output success">[LOCAL] Gestures Activator v2.0.0</div>
             <div class="console-output">├─ Android 15+ · API 35</div>
@@ -184,28 +191,52 @@
         <div class="arch-grid">
           <article class="arch-item">
             <p class="arch-num">HGA // 01</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Yedi hareket bölgesi ekranını büyüt" data-label-tr="Yedi hareket bölgesi ekranını büyüt" data-label-en="Enlarge screenshot of Seven gesture zones">
+              <img loading="lazy" alt="" src="../../assets/gestures-activator/map-tr.webp"
+                data-src-tr="../../assets/gestures-activator/map-tr.webp" data-src-en="../../assets/gestures-activator/map-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Yedi hareket bölgesi</span><span class="t-en">Seven gesture zones</span></h3>
             <p class="arch-desc"><span class="t-tr">Alt çizgiye ve ekranın iki yanındaki altı bölgeye kaydırma, bekleme ve basılı tutma hareketleri atayın.</span><span class="t-en">Assign swipe, pause and long-press actions to the bottom bar and six zones along the sides of the screen.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">HGA // 02</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Canlı önizleme ekranını büyüt" data-label-tr="Canlı önizleme ekranını büyüt" data-label-en="Enlarge screenshot of Live preview">
+              <img loading="lazy" alt="" src="../../assets/gestures-activator/zone-tr.webp"
+                data-src-tr="../../assets/gestures-activator/zone-tr.webp" data-src-en="../../assets/gestures-activator/zone-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Canlı önizleme</span><span class="t-en">Live preview</span></h3>
             <p class="arch-desc"><span class="t-tr">Yan bölgelerin genişliğini ve uzunluğunu, alt çizginin yüksekliğini ayarlarken değişiklikleri anında görün.</span><span class="t-en">Preview changes as you adjust the width and length of each side zone and the height of the bottom bar.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">HGA // 03</p>
-            <h3 class="arch-title"><span class="t-tr">Gezinme</span><span class="t-en">Navigation</span></h3>
-            <p class="arch-desc"><span class="t-tr">Geri dönmek, ana ekrana gitmek veya son uygulamaları açmak için en rahat ulaştığınız bölgeleri seçin.</span><span class="t-en">Choose the zones within easiest reach for Back, Home and Recents.</span></p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Alt çizgi ve hızlı geçiş ekranını büyüt" data-label-tr="Alt çizgi ve hızlı geçiş ekranını büyüt" data-label-en="Enlarge screenshot of Bottom bar and quick switch">
+              <img loading="lazy" alt="" src="../../assets/gestures-activator/bottom-tr.webp"
+                data-src-tr="../../assets/gestures-activator/bottom-tr.webp" data-src-en="../../assets/gestures-activator/bottom-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <h3 class="arch-title"><span class="t-tr">Alt çizgi ve hızlı geçiş</span><span class="t-en">Bottom bar and quick switch</span></h3>
+            <p class="arch-desc"><span class="t-tr">Ana ekrana dönmek için yukarı kaydırın. Son uygulamaları görmek için kaydırıp bekleyin. Sağa veya sola kaydırarak uygulama değiştirin.</span><span class="t-en">Swipe up for Home, swipe up and hold for Recents, or swipe left or right to switch apps.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">HGA // 04</p>
-            <h3 class="arch-title"><span class="t-tr">Hızlı geçiş</span><span class="t-en">Quick switching</span></h3>
-            <p class="arch-desc"><span class="t-tr">Uygulamalar arasında geçiş yapmak için bir hareket belirleyin. Hareketler sistem eylemlerini tetikler. Geçiş animasyonları parmağınızı takip etmez.</span><span class="t-en">Set a gesture to switch between apps. Gestures trigger system actions. Transition animations do not track your finger.</span></p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Ayarlar ve yedekleme ekranını büyüt" data-label-tr="Ayarlar ve yedekleme ekranını büyüt" data-label-en="Enlarge screenshot of Settings and backup">
+              <img loading="lazy" alt="" src="../../assets/gestures-activator/menu-tr.webp"
+                data-src-tr="../../assets/gestures-activator/menu-tr.webp" data-src-en="../../assets/gestures-activator/menu-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <h3 class="arch-title"><span class="t-tr">Ayarlar ve yedekleme</span><span class="t-en">Settings and backup</span></h3>
+            <p class="arch-desc"><span class="t-tr">Hareket ve görünüm ayarlarınızı dosyaya yedekleyin. Menüden yedeğinizi geri yükleyin veya uygulama dilini değiştirin.</span><span class="t-en">Back up gesture and appearance settings to a file. Use the menu to restore a backup or change the app language.</span></p>
           </article>
         </div>
         <section id="architecture" class="arch-item">
           <h2 class="arch-title"><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility and permissions</span></h2>
-          <p class="arch-desc"><span class="t-tr">Üçüncü taraf başlatıcılarda ADB üzerinden WRITE_SECURE_SETTINGS izni ve uygulamanın erişilebilirlik hizmeti gerekir. Root veya LSPosed gerekmez. Smart Launcher ile HyperOS 3 ve 4’te denendi. Uyumluluk başlatıcıya ve ROM sürümüne göre değişebilir.</span><span class="t-en">Third-party launchers require the WRITE_SECURE_SETTINGS permission via ADB and the app’s accessibility service. No root or LSPosed is required. Tested with Smart Launcher on HyperOS 3 and 4. Compatibility varies by launcher and ROM.</span></p>
+          <p class="arch-desc"><span class="t-tr">Üçüncü taraf başlatıcılarda ADB üzerinden WRITE_SECURE_SETTINGS izni ve uygulamanın erişilebilirlik hizmeti gerekir. Root veya LSPosed gerekmez. Smart Launcher ile HyperOS 3 ve 4’te denendi. Uyumluluk başlatıcıya ve ROM sürümüne göre değişebilir. Geçiş animasyonları parmağınızı takip etmez.</span><span class="t-en">Third-party launchers require the WRITE_SECURE_SETTINGS permission via ADB and the app’s accessibility service. No root or LSPosed is required. Tested with Smart Launcher on HyperOS 3 and 4. Compatibility varies by launcher and ROM. Transition animations do not track your finger.</span></p>
         </section>
       </section>
 
@@ -254,6 +285,16 @@
       </div>
     </footer>
 
+    <dialog class="viewer" aria-labelledby="shot-title">
+      <img alt="" />
+      <div class="viewer-bar">
+        <button type="button" data-step="-1" aria-label="Önceki" data-label-tr="Önceki" data-label-en="Previous">←</button>
+        <strong id="shot-title" aria-live="polite"></strong>
+        <button type="button" data-step="1" aria-label="Sonraki" data-label-tr="Sonraki" data-label-en="Next">→</button>
+        <button type="button" class="close" aria-label="Kapat" data-label-tr="Kapat" data-label-en="Close">×</button>
+      </div>
+    </dialog>
+    <script src="../media.js" defer></script>
     <script src="../../i18n.js" defer></script>
   </body>
 </html>

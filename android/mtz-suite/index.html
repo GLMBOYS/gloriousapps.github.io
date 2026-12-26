@@ -127,14 +127,15 @@
           <p class="hero-desc"><span class="t-tr">Farklı HyperOS temalarından simgeleri, yazı tiplerini ve kilit ekranlarını seçip kendi temanızı oluşturun.</span><span class="t-en">Mix icons, fonts and lock screens from different HyperOS themes to build your own.</span></p>
           <div class="hero-tech-pills">
             <span class="tech-tag highlight"><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></span>
-            <span class="tech-tag">v1.0.0 (104) · <span class="t-tr">Yakında</span><span class="t-en">Upcoming</span></span>
+            <span class="tech-tag">v1.0.0 (104)</span>
           </div>
           <div class="hero-cta-group">
-            <a class="btn-primary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
+            <a class="btn-primary watch" href="#promo">▶ <span class="t-tr">TANITIMI İZLE</span><span class="t-en">WATCH VIDEO</span> · 0:30</a>
+            <a class="btn-secondary" href="#apps"><span class="t-tr">ÖZELLİKLER</span><span class="t-en">FEATURES</span> ↓</a>
             <a class="btn-secondary" href="#architecture"><span class="t-tr">UYUMLULUK VE İZİNLER</span><span class="t-en">COMPATIBILITY &amp; PERMISSIONS</span> ↓</a>
           </div>
         </div>
-        <div class="hero-console-box" aria-hidden="true">
+        <div class="hero-console-box" id="promo">
           <div class="console-header">
             <div class="console-dots">
               <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
@@ -142,9 +143,15 @@
             <span class="console-title">glmboys@android: ~/mtz-suite</span>
           </div>
           <div class="app-art">
-            <img src="../../assets/mtz-suite-icon.png" width="152" height="152" alt="" />
+            <video controls playsinline preload="none" width="1080" height="1920"
+              aria-label="MTZ Suite tanıtım videosu"
+              data-label-tr="MTZ Suite tanıtım videosu" data-label-en="MTZ Suite promo video"
+              poster="../../assets/mtz-suite/promo-tr.jpg"
+              data-poster-tr="../../assets/mtz-suite/promo-tr.jpg" data-poster-en="../../assets/mtz-suite/promo-en.jpg"
+              src="../../assets/mtz-suite/promo-tr.mp4"
+              data-src-tr="../../assets/mtz-suite/promo-tr.mp4" data-src-en="../../assets/mtz-suite/promo-en.mp4"></video>
           </div>
-          <div class="console-body">
+          <div class="console-body" aria-hidden="true">
             <div class="console-line"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --info</div>
             <div class="console-output success">[UPCOMING] MTZ Suite v1.0.0 (104)</div>
             <div class="console-output">├─ Android 8.0+ · API 26</div>
@@ -184,21 +191,45 @@
         <div class="arch-grid">
           <article class="arch-item">
             <p class="arch-num">MTZ // 01</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Tema kitaplığı ekranını büyüt" data-label-tr="Tema kitaplığı ekranını büyüt" data-label-en="Enlarge screenshot of Theme library">
+              <img loading="lazy" alt="" src="../../assets/mtz-suite/import-tr.webp"
+                data-src-tr="../../assets/mtz-suite/import-tr.webp" data-src-en="../../assets/mtz-suite/import-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Tema kitaplığı</span><span class="t-en">Theme library</span></h3>
             <p class="arch-desc"><span class="t-tr">Tek seferde beş MTZ paketi içe aktarın. Önizlemelere göz atın ve temaları başlığa veya dosya adına göre arayın.</span><span class="t-en">Import up to five MTZ packages at once. Browse previews and search by title or file name.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">MTZ // 02</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Temanı Oluştur ekranını büyüt" data-label-tr="Temanı Oluştur ekranını büyüt" data-label-en="Enlarge screenshot of Theme builder">
+              <img loading="lazy" alt="" src="../../assets/mtz-suite/builder-tr.webp"
+                data-src-tr="../../assets/mtz-suite/builder-tr.webp" data-src-en="../../assets/mtz-suite/builder-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Temanı Oluştur</span><span class="t-en">Theme builder</span></h3>
             <p class="arch-desc"><span class="t-tr">Bir temel tema seçin. Diğer paketlerden duvar kâğıdı, saat ve durum çubuğu ekleyip sonucu MTZ olarak dışa aktarın.</span><span class="t-en">Pick a base theme, add wallpaper, a clock and a status bar from other packages, then export the result as an MTZ file.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">MTZ // 03</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Cihazda çeviri ekranını büyüt" data-label-tr="Cihazda çeviri ekranını büyüt" data-label-en="Enlarge screenshot of On-device translation">
+              <img loading="lazy" alt="" src="../../assets/mtz-suite/translation-tr.webp"
+                data-src-tr="../../assets/mtz-suite/translation-tr.webp" data-src-en="../../assets/mtz-suite/translation-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Cihazda çeviri</span><span class="t-en">On-device translation</span></h3>
             <p class="arch-desc"><span class="t-tr">Dil modellerini indirdikten sonra tema metinlerini cihazınızda çevirin. Görsellerdeki Çince yazıları okumak için OCR seçeneğini açın.</span><span class="t-en">Download language models to translate theme text on your device. Enable OCR to read Chinese text in images.</span></p>
           </article>
           <article class="arch-item">
             <p class="arch-num">MTZ // 04</p>
+            <button class="shot" type="button" aria-haspopup="dialog"
+              aria-label="Dönüştürme ve yedekleme ekranını büyüt" data-label-tr="Dönüştürme ve yedekleme ekranını büyüt" data-label-en="Enlarge screenshot of Conversion and backup">
+              <img loading="lazy" alt="" src="../../assets/mtz-suite/backup-tr.webp"
+                data-src-tr="../../assets/mtz-suite/backup-tr.webp" data-src-en="../../assets/mtz-suite/backup-en.webp" />
+              <span aria-hidden="true">⤢</span>
+            </button>
             <h3 class="arch-title"><span class="t-tr">Dönüştürme ve yedekleme</span><span class="t-en">Conversion and backup</span></h3>
             <p class="arch-desc"><span class="t-tr">Desteklenen Xiaomi Temalar yedeklerini (.bak) MTZ’ye dönüştürün. Kitaplığınızı WebDAV ile yedekleyip geri yükleyin.</span><span class="t-en">Convert supported Xiaomi Themes backups (.bak) to MTZ. Back up and restore your library with WebDAV.</span></p>
           </article>
@@ -216,7 +247,7 @@
             <div class="terminal-prompt-area">
               <h2><span class="t-tr">Yakında Google Play’de</span><span class="t-en">Coming soon to Google Play</span></h2>
               <p><span class="t-tr">Yayın tarihi henüz belli değil. Mağaza bağlantısı hazır olduğunda burada paylaşılacak.</span><span class="t-en">No release date has been set. The store link will appear here when available.</span></p>
-              <div class="terminal-snippet"><code><span class="t-tr">Kapalı kaynak · Yerel derleme 1.0.0 (103)</span><span class="t-en">Closed source · Local build 1.0.0 (103)</span></code></div>
+              <div class="terminal-snippet"><code><span class="t-tr">Kapalı kaynak · Yerel derleme</span><span class="t-en">Closed source · Local build</span></code></div>
             </div>
             <div class="connect-buttons">
               <a class="btn-connect telegram" href="https://t.me/Glorioustr">Telegram <span>@Glorioustr ↗</span></a>
@@ -254,6 +285,16 @@
       </div>
     </footer>
 
+    <dialog class="viewer" aria-labelledby="shot-title">
+      <img alt="" />
+      <div class="viewer-bar">
+        <button type="button" data-step="-1" aria-label="Önceki" data-label-tr="Önceki" data-label-en="Previous">←</button>
+        <strong id="shot-title" aria-live="polite"></strong>
+        <button type="button" data-step="1" aria-label="Sonraki" data-label-tr="Sonraki" data-label-en="Next">→</button>
+        <button type="button" class="close" aria-label="Kapat" data-label-tr="Kapat" data-label-en="Close">×</button>
+      </div>
+    </dialog>
+    <script src="../media.js" defer></script>
     <script src="../../i18n.js" defer></script>
   </body>
 </html>
