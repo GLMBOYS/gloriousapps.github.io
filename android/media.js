@@ -1,10 +1,4 @@
 const video = document.querySelector('#promo video');
-document.querySelector('.watch').addEventListener('click', event => {
-  event.preventDefault();
-  video.focus({ preventScroll: true });
-  video.scrollIntoView({ block: 'center' });
-  video.play().catch(() => video.focus());
-});
 
 const viewer = document.querySelector('.viewer');
 const shots = [...document.querySelectorAll('.shot')];
