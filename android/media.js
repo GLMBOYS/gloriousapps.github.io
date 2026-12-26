@@ -9,6 +9,7 @@ document.querySelector('.watch').addEventListener('click', event => {
 const viewer = document.querySelector('.viewer');
 const shots = [...document.querySelectorAll('.shot')];
 let current = 0;
+let resumeAfterGallery = false;
 
 function showShot(index) {
   current = (index + shots.length) % shots.length;
@@ -20,10 +21,14 @@ function showShot(index) {
 
 shots.forEach((shot, index) => {
   shot.addEventListener('click', () => {
+    resumeAfterGallery = !video.paused;
     video.pause();
     showShot(index);
     viewer.showModal();
   });
+});
+viewer.addEventListener('close', () => {
+  if (resumeAfterGallery) video.play().catch(() => {});
 });
 viewer.addEventListener('click', event => {
   if (event.target === viewer || event.target.closest('.close')) viewer.close();
