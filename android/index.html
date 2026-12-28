@@ -47,7 +47,7 @@
         document.documentElement.setAttribute('lang', lang);
       })();
     </script>
-    <link rel="stylesheet" href="workspace.css?v=contact" />
+    <link rel="stylesheet" href="workspace.css?v=modules" />
   </head>
   <body
     data-doc-tr="GLMBOYS // Android &amp; HyperOS Tooling Lab"
@@ -378,11 +378,14 @@
                 </span>
               </p>
               <div class="console-body contact-console" aria-hidden="true">
-                <div class="console-line"><span class="console-prompt">&gt;</span> glmboys --modules --list</div>
-                <div class="console-output success">[LOCAL] Android / HyperOS</div>
-                <div class="console-output">├─ MTZ Suite v1.0.0 (105)</div>
-                <div class="console-output cyan">└─ Gestures Activator v2.0.0</div>
-                <div class="console-line"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+                <div class="console-line"> <span class="console-prompt">&gt;</span> <span class="console-cmd">glmboys --module HyperOS-MTZ-Suite --version</span></div>
+                <div class="console-output success">[LOCAL] MTZ Suite v1.0.0 (105)</div>
+                <div class="console-output">├─ Requires: Android 8.0+ (API 26) · Shizuku or Shevery for theme application</div>
+                <div class="console-output">└─ Features: MTZ import, BAK converter, theme composer, translator</div>
+                <div class="console-line"> <span class="console-prompt">&gt;</span> <span class="console-cmd">glmboys --module Gestures-Activator --check</span></div>
+                <div class="console-output cyan">[v2.0.0] ADB (WRITE_SECURE_SETTINGS) + Accessibility</div>
+                <div class="console-output success">[TARGET] HyperOS 3 / 4 · min Android 15 (API 35)</div>
+                <div class="console-line"> <span class="console-prompt">&gt;</span> <span class="console-cmd">glmboys-workspace --status</span> <span class="console-cursor"></span></div>
               </div>
             </div>
             <div class="connect-buttons">

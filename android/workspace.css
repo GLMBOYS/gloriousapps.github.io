@@ -175,6 +175,8 @@ a.tech-tag:hover { border-color: var(--neon-cyan); }
   padding: 15px 20px;
   line-height: 1.6;
 }
+.contact-console .console-line { align-items: baseline; flex-wrap: wrap; row-gap: 0; }
+.contact-console .console-cmd { flex: 0 1 auto; max-width: calc(100% - 18px); }
 .contact-console .console-line:last-child { margin: 10px 0 0; }
 .contact-console .console-cursor { animation: none; }
 .btn-connect, .footer-links, .terminal-top { flex-wrap: wrap; gap: 8px; }
