@@ -166,9 +166,17 @@ a.tech-tag:hover { border-color: var(--neon-cyan); }
 .shot, .viewer { border-radius: 20px; }
 .shot span, .viewer button { border-radius: 50%; }
 .shot span { bottom: 8px; right: 8px; }
-.terminal-content-grid { padding: clamp(22px, 3.2vw, 46px); }
-.terminal-snippet, .btn-connect { border-radius: 16px; }
-.terminal-snippet code { overflow-wrap: anywhere; }
+.terminal-content-grid { padding: clamp(22px, 3.2vw, 46px); align-items: start; }
+.terminal-connect-card { scroll-margin-top: 100px; }
+.contact-console, .btn-connect { border-radius: 16px; }
+.contact-console {
+  background: #091323;
+  border: 1px solid var(--border-dim);
+  padding: 15px 20px;
+  line-height: 1.6;
+}
+.contact-console .console-line:last-child { margin: 10px 0 0; }
+.contact-console .console-cursor { animation: none; }
 .btn-connect, .footer-links, .terminal-top { flex-wrap: wrap; gap: 8px; }
 .site-footer { border-top: 1px solid var(--border-dim); background: #080e1c; }
 @media (max-width: 1180px) {
