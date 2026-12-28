@@ -48,6 +48,7 @@
     </script>
     <link rel="stylesheet" href="../apps.css?v=wide" />
     <link rel="stylesheet" href="../workspace.css" />
+    <link rel="stylesheet" href="../help.css" />
   </head>
   <body>
     <div class="scanline-layer" aria-hidden="true"></div>
@@ -95,7 +96,7 @@
             </a>
           </li>
           <li>
-            <a href="#connect"><span class="nav-idx">[03]</span>
+            <a href="#console"><span class="nav-idx">[03]</span>
               <span class="t-tr">KONSOL</span><span class="t-en">CONSOLE</span>
             </a>
           </li>
@@ -136,6 +137,7 @@
           <div class="hero-cta-group">
             <a class="btn-primary" href="#apps"><span class="t-tr">Özellikler</span><span class="t-en">Features</span> ↓</a>
             <a class="btn-secondary" href="#architecture"><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility &amp; permissions</span> ↓</a>
+            <a class="btn-secondary mobile-help" href="#console">&gt;_ <span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></a>
           </div>
         </div>
         <div class="hero-console-box" id="promo">
@@ -243,6 +245,129 @@
         </section>
       </section>
 
+      <section id="console" class="help-console" aria-labelledby="help-heading">
+        <div class="help-topics">
+          <p class="section-label">// MTZ Suite</p>
+          <h2 class="section-heading-title" id="help-heading"><span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></h2>
+          <p><span class="t-tr">Ayrıntılar için bir konu seçin.</span><span class="t-en">Choose a topic to see the details.</span></p>
+          <div class="topic-links">
+            <a href="#guide-setup" aria-current="true"><span class="nav-idx">[01]</span> <span class="t-tr">kurulum</span><span class="t-en">setup</span></a>
+            <a href="#guide-import"><span class="nav-idx">[02]</span> <span class="t-tr">içe aktar</span><span class="t-en">import</span></a>
+            <a href="#guide-theme"><span class="nav-idx">[03]</span> <span class="t-tr">tema</span><span class="t-en">theme</span></a>
+            <a href="#guide-translate"><span class="nav-idx">[04]</span> <span class="t-tr">çeviri</span><span class="t-en">translate</span></a>
+            <a href="#guide-backup"><span class="nav-idx">[05]</span> <span class="t-tr">yedek</span><span class="t-en">backup</span></a>
+            <a href="#guide-troubleshoot"><span class="nav-idx">[06]</span> <span class="t-tr">uygulanmıyor</span><span class="t-en">troubleshoot</span></a>
+          </div>
+          <a class="help-contact" href="#connect"><span class="t-tr">İletişime geç</span><span class="t-en">Get in touch</span> ↓</a>
+        </div>
+        <div class="hero-console-box">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+            </div>
+            <span class="console-title">glmboys@android: ~/mtz-suite</span>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <article class="guide" id="guide-setup">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">kurulum</span><span class="t-en">setup</span></h3>
+                  <span class="guide-index">01 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/builder-tr.webp" data-src-tr="../../assets/mtz-suite/builder-tr.webp" data-src-en="../../assets/mtz-suite/builder-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --setup</div>
+                <div class="console-output success">[HELP] <span class="t-tr">kurulum</span><span class="t-en">setup</span></div>
+                <p class="console-output"><span class="t-tr">Kitaplık, çeviri ve tema oluşturma için ek izin gerekmez. Tema uygulamak veya BAK dönüştürmek için Shizuku ya da Shevery’yi başlatın ve MTZ Suite’e erişim izni verin. Root gerekmez.</span><span class="t-en">The library, translation and theme builder need no extra permissions. To apply a theme or convert a BAK file, start Shizuku or Shevery and grant MTZ Suite access. Root is optional.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-import">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">içe aktar</span><span class="t-en">import</span></h3>
+                  <span class="guide-index">02 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/import-tr.webp" data-src-tr="../../assets/mtz-suite/import-tr.webp" data-src-en="../../assets/mtz-suite/import-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --import</div>
+                <div class="console-output success">[HELP] <span class="t-tr">içe aktar</span><span class="t-en">import</span></div>
+                <p class="console-output"><span class="t-tr">Panelden MTZ Import’u açın. Tek paket veya en fazla beş MTZ dosyası seçin. Doğrulama bittiğinde Kitaplık’ta dosya adına göre arayın.</span><span class="t-en">Open MTZ Import from the dashboard. Select one package or up to five MTZ files. After validation, search by file name in the library.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-theme">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">tema</span><span class="t-en">theme</span></h3>
+                  <span class="guide-index">03 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/builder-tr.webp" data-src-tr="../../assets/mtz-suite/builder-tr.webp" data-src-en="../../assets/mtz-suite/builder-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --theme</div>
+                <div class="console-output success">[HELP] <span class="t-tr">tema</span><span class="t-en">theme</span></div>
+                <p class="console-output"><span class="t-tr">Temanı Oluştur bölümünde temel temayı seçin. Simgeler ve kilit ekranı gibi bileşenleri diğer paketlerden ekleyin. Önizlemeyi kontrol edip sonucu MTZ olarak dışa aktarın.</span><span class="t-en">In Create Theme, select a base theme. Add icons or a lock screen from other packages. Check the preview and export your theme as an MTZ file.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-translate">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">çeviri</span><span class="t-en">translate</span></h3>
+                  <span class="guide-index">04 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/translation-tr.webp" data-src-tr="../../assets/mtz-suite/translation-tr.webp" data-src-en="../../assets/mtz-suite/translation-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --translate</div>
+                <div class="console-output success">[HELP] <span class="t-tr">çeviri</span><span class="t-en">translate</span></div>
+                <p class="console-output"><span class="t-tr">Çeviri Ayarları’nda hedef dili seçin. Görsellerdeki Çince metinler için görsel çeviriyi açın. İlk model indirmesi internet gerektirir. Çeviri cihazda çalışır.</span><span class="t-en">Select the target language in Translation Settings. Enable text recognition for Chinese text in images. The initial model download needs internet access. Translation runs on your device.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-backup">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">yedek</span><span class="t-en">backup</span></h3>
+                  <span class="guide-index">05 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/backup-tr.webp" data-src-tr="../../assets/mtz-suite/backup-tr.webp" data-src-en="../../assets/mtz-suite/backup-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --backup</div>
+                <div class="console-output success">[HELP] <span class="t-tr">yedek</span><span class="t-en">backup</span></div>
+                <p class="console-output"><span class="t-tr">Xiaomi Temalar yedeğini dönüştürmek için BAK Converter’ı açıp desteklenen .bak dosyasını seçin. MTZ Suite kitaplığını saklamak için Yedekleme bölümünde yerel depolama veya WebDAV kullanın.</span><span class="t-en">To convert a Xiaomi Themes backup, open BAK Converter and select a supported .bak file. To save the MTZ Suite library, use local storage or WebDAV in Backup.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-troubleshoot">
+              <div class="guide-art">
+                <div>
+                  <small>MTZ Suite</small>
+                  <h3><span class="t-tr">uygulanmıyor</span><span class="t-en">troubleshoot</span></h3>
+                  <span class="guide-index">06 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/mtz-suite/import-tr.webp" data-src-tr="../../assets/mtz-suite/import-tr.webp" data-src-en="../../assets/mtz-suite/import-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --troubleshoot</div>
+                <div class="console-output success">[HELP] <span class="t-tr">uygulanmıyor</span><span class="t-en">troubleshoot</span></div>
+                <p class="console-output"><span class="t-tr">Shizuku veya Shevery bağlantısının açık olduğunu ve MTZ Suite iznini kontrol edin. Xiaomi Temalar onay isterse ekrandaki adımları izleyin. Sorun sürerse Canlı Tanılama’da uygulama adımını inceleyin.</span><span class="t-en">Check that Shizuku or Shevery is running and MTZ Suite has access. Follow any confirmation prompts in Xiaomi Themes. If the issue persists, review the apply step in Live Diagnostics.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="connect-section" id="connect">
         <div class="terminal-connect-card">
           <div class="terminal-top"><span>glmboys@system-core: ~ // MTZ</span><span>STATUS: UPCOMING</span></div>
@@ -299,6 +424,7 @@
         <button type="button" class="close" aria-label="Kapat" data-label-tr="Kapat" data-label-en="Close">×</button>
       </div>
     </dialog>
+    <script src="../help.js" defer></script>
     <script src="../media.js?v=3" defer></script>
     <script src="../../i18n.js?v=wide" defer></script>
   </body>

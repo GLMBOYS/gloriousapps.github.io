@@ -48,6 +48,7 @@
       })();
     </script>
     <link rel="stylesheet" href="workspace.css" />
+    <link rel="stylesheet" href="help.css" />
   </head>
   <body
     data-doc-tr="GLMBOYS // Android &amp; HyperOS Tooling Lab"
@@ -98,7 +99,7 @@
             </a>
           </li>
           <li>
-            <a href="#connect"><span class="nav-idx">[03]</span>
+            <a href="#console"><span class="nav-idx">[03]</span>
               <span class="t-tr">KONSOL</span><span class="t-en">CONSOLE</span>
             </a>
           </li>
@@ -153,6 +154,7 @@
           </div>
 
           <div class="hero-cta-group">
+            <a class="btn-secondary mobile-help" href="#console">&gt;_ <span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></a>
             <a class="btn-primary" href="#apps">
               <span class="t-tr">Uygulamaları keşfet ↓</span>
               <span class="t-en">Explore apps ↓</span>
@@ -359,6 +361,63 @@
       </section>
 
       <!-- DEVELOPER TERMINAL & CONNECT CONSOLE -->
+      <section id="console" class="help-console" aria-labelledby="help-heading">
+        <div class="help-topics">
+          <p class="section-label">// ANDROID</p>
+          <h2 class="section-heading-title" id="help-heading"><span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></h2>
+          <p><span class="t-tr">Bir uygulama seçin ve kullanım rehberini açın.</span><span class="t-en">Choose an app to explore its guide.</span></p>
+          <div class="topic-links">
+            <a href="#guide-mtz-suite" aria-current="true"><span class="nav-idx">[01]</span> MTZ Suite</a>
+            <a href="#guide-gestures-activator"><span class="nav-idx">[02]</span> Gestures Activator</a>
+          </div>
+          <a class="help-contact" href="#connect"><span class="t-tr">İletişime geç</span><span class="t-en">Get in touch</span> ↓</a>
+        </div>
+        <div class="hero-console-box">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+            </div>
+            <span class="console-title">glmboys@android: ~/help</span>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <article class="guide" id="guide-mtz-suite">
+              <div class="guide-art">
+                <div>
+                  <small>GLMBOYS / ANDROID</small>
+                  <h3>MTZ Suite</h3>
+                  <span class="guide-index">01 / 02</span>
+                </div>
+                <img loading="lazy" src="../assets/mtz-suite/builder-tr.webp" data-src-tr="../assets/mtz-suite/builder-tr.webp" data-src-en="../assets/mtz-suite/builder-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module mtz-suite --info</div>
+                <div class="console-output success">[HELP] MTZ Suite</div>
+                <p class="console-output"><span class="t-tr">MTZ temalarını birleştirin, çevirin ve yedekleyin. Android 8.0 veya üzeri gerekir.</span><span class="t-en">Combine, translate and back up MTZ themes. Requires Android 8.0 or later.</span></p>
+                <a class="guide-link" href="mtz-suite/#console">MTZ Suite · <span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span> →</a>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-gestures-activator">
+              <div class="guide-art">
+                <div>
+                  <small>GLMBOYS / ANDROID</small>
+                  <h3>Gestures Activator</h3>
+                  <span class="guide-index">02 / 02</span>
+                </div>
+                <img loading="lazy" src="../assets/gestures-activator/map-tr.webp" data-src-tr="../assets/gestures-activator/map-tr.webp" data-src-en="../assets/gestures-activator/map-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --info</div>
+                <div class="console-output success">[HELP] Gestures Activator</div>
+                <p class="console-output"><span class="t-tr">HyperOS 3 ve 4’te yedi hareket bölgesine görev atayın. Android 15 veya üzeri gerekir.</span><span class="t-en">Assign actions to seven gesture zones on HyperOS 3 and 4. Requires Android 15 or later.</span></p>
+                <a class="guide-link" href="gestures-activator/#console">Gestures Activator · <span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span> →</a>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="connect-section" id="connect">
         <div class="terminal-connect-card">
           <div class="terminal-top">
@@ -430,6 +489,7 @@
       </div>
     </footer>
 
+    <script src="help.js" defer></script>
     <script src="../i18n.js" defer></script>
   </body>
 </html>

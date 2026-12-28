@@ -48,6 +48,7 @@
     </script>
     <link rel="stylesheet" href="../apps.css?v=wide" />
     <link rel="stylesheet" href="../workspace.css" />
+    <link rel="stylesheet" href="../help.css" />
   </head>
   <body>
     <div class="scanline-layer" aria-hidden="true"></div>
@@ -95,7 +96,7 @@
             </a>
           </li>
           <li>
-            <a href="#connect"><span class="nav-idx">[03]</span>
+            <a href="#console"><span class="nav-idx">[03]</span>
               <span class="t-tr">KONSOL</span><span class="t-en">CONSOLE</span>
             </a>
           </li>
@@ -136,6 +137,7 @@
           <div class="hero-cta-group">
             <a class="btn-primary" href="#apps"><span class="t-tr">Özellikler</span><span class="t-en">Features</span> ↓</a>
             <a class="btn-secondary" href="#architecture"><span class="t-tr">Uyumluluk ve izinler</span><span class="t-en">Compatibility &amp; permissions</span> ↓</a>
+            <a class="btn-secondary mobile-help" href="#console">&gt;_ <span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></a>
           </div>
         </div>
         <div class="hero-console-box" id="promo">
@@ -243,6 +245,129 @@
         </section>
       </section>
 
+      <section id="console" class="help-console" aria-labelledby="help-heading">
+        <div class="help-topics">
+          <p class="section-label">// Gestures Activator</p>
+          <h2 class="section-heading-title" id="help-heading"><span class="t-tr">Yardım konsolu</span><span class="t-en">Help console</span></h2>
+          <p><span class="t-tr">Ayrıntılar için bir konu seçin.</span><span class="t-en">Choose a topic to see the details.</span></p>
+          <div class="topic-links">
+            <a href="#guide-setup" aria-current="true"><span class="nav-idx">[01]</span> <span class="t-tr">kurulum</span><span class="t-en">setup</span></a>
+            <a href="#guide-compatibility"><span class="nav-idx">[02]</span> <span class="t-tr">uyumluluk</span><span class="t-en">compatibility</span></a>
+            <a href="#guide-zones"><span class="nav-idx">[03]</span> <span class="t-tr">bölgeler</span><span class="t-en">zones</span></a>
+            <a href="#guide-brightness"><span class="nav-idx">[04]</span> <span class="t-tr">parlaklık</span><span class="t-en">brightness</span></a>
+            <a href="#guide-backup"><span class="nav-idx">[05]</span> <span class="t-tr">yedek</span><span class="t-en">backup</span></a>
+            <a href="#guide-troubleshoot"><span class="nav-idx">[06]</span> <span class="t-tr">çalışmıyor</span><span class="t-en">troubleshoot</span></a>
+          </div>
+          <a class="help-contact" href="#connect"><span class="t-tr">İletişime geç</span><span class="t-en">Get in touch</span> ↓</a>
+        </div>
+        <div class="hero-console-box">
+          <div class="console-header">
+            <div class="console-dots" aria-hidden="true">
+              <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+            </div>
+            <span class="console-title">glmboys@android: ~/gestures-activator</span>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <article class="guide" id="guide-setup">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">kurulum</span><span class="t-en">setup</span></h3>
+                  <span class="guide-index">01 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/menu-tr.webp" data-src-tr="../../assets/gestures-activator/menu-tr.webp" data-src-en="../../assets/gestures-activator/menu-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --setup</div>
+                <div class="console-output success">[HELP] <span class="t-tr">kurulum</span><span class="t-en">setup</span></div>
+                <p class="console-output"><span class="t-tr">Üçüncü taraf başlatıcı kullanıyorsanız ADB üzerinden WRITE_SECURE_SETTINGS izni verin. Android erişilebilirlik ayarlarında HyperOS Gestures hizmetini açın. Uygulamaya dönüp Hareketle gezinme düğmesine dokunun.</span><span class="t-en">For third-party launchers, grant WRITE_SECURE_SETTINGS via ADB. Enable HyperOS Gestures in Android accessibility settings. Return to the app and tap Gesture navigation.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-compatibility">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">uyumluluk</span><span class="t-en">compatibility</span></h3>
+                  <span class="guide-index">02 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/map-tr.webp" data-src-tr="../../assets/gestures-activator/map-tr.webp" data-src-en="../../assets/gestures-activator/map-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --compatibility</div>
+                <div class="console-output success">[HELP] <span class="t-tr">uyumluluk</span><span class="t-en">compatibility</span></div>
+                <p class="console-output"><span class="t-tr">En düşük sürüm Android 15’tir. Smart Launcher ile HyperOS 3 ve 4’te test edildi. Diğer başlatıcılarda sonuç ROM sürümüne göre değişebilir. Üçüncü taraf başlatıcılarda root veya LSPosed gerekmez.</span><span class="t-en">Android 15 or newer is required. Tested with Smart Launcher on HyperOS 3 and 4. Other launchers may behave differently depending on the ROM. Third-party launchers do not require root or LSPosed.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-zones">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">bölgeler</span><span class="t-en">zones</span></h3>
+                  <span class="guide-index">03 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/bottom-tr.webp" data-src-tr="../../assets/gestures-activator/bottom-tr.webp" data-src-en="../../assets/gestures-activator/bottom-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --zones</div>
+                <div class="console-output success">[HELP] <span class="t-tr">bölgeler</span><span class="t-en">zones</span></div>
+                <p class="console-output"><span class="t-tr">Hareketler ekranında alt çizgiyi veya altı yan bölgeden birini seçin. Tetikleme alanını ayarlayıp kaydırma veya basılı tutma hareketine bir görev atayın.</span><span class="t-en">In Gestures, choose the bottom bar or one of six side zones. Adjust the trigger area and assign an action to a swipe or a long press.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-brightness">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">parlaklık</span><span class="t-en">brightness</span></h3>
+                  <span class="guide-index">04 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/zone-tr.webp" data-src-tr="../../assets/gestures-activator/zone-tr.webp" data-src-en="../../assets/gestures-activator/zone-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --brightness</div>
+                <div class="console-output success">[HELP] <span class="t-tr">parlaklık</span><span class="t-en">brightness</span></div>
+                <p class="console-output"><span class="t-tr">Android’de Sistem ayarlarını değiştirme iznini açın. Hareketler bölümünden bir yan bölge seçin ve “İçe çek, sonra kaydır” hareketine Parlaklık kaydırıcısını atayın.</span><span class="t-en">Allow the app to modify system settings in Android. In Gestures, choose a side zone and assign Brightness slider to “Pull in, then slide”.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-backup">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">yedek</span><span class="t-en">backup</span></h3>
+                  <span class="guide-index">05 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/menu-tr.webp" data-src-tr="../../assets/gestures-activator/menu-tr.webp" data-src-en="../../assets/gestures-activator/menu-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --backup</div>
+                <div class="console-output success">[HELP] <span class="t-tr">yedek</span><span class="t-en">backup</span></div>
+                <p class="console-output"><span class="t-tr">Menüden Yedekle’yi seçip JSON dosyasını saklayın. Yeni kurulumda Geri yükle ile dosyayı açın. Android izinlerini ve sistem gezinme modunu ayrıca ayarlayın.</span><span class="t-en">Select Back up in the menu and save the JSON file. In a new installation, use Restore to open it. Set Android permissions and the system navigation mode separately.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+            <article class="guide" id="guide-troubleshoot">
+              <div class="guide-art">
+                <div>
+                  <small>Gestures Activator</small>
+                  <h3><span class="t-tr">çalışmıyor</span><span class="t-en">troubleshoot</span></h3>
+                  <span class="guide-index">06 / 06</span>
+                </div>
+                <img loading="lazy" src="../../assets/gestures-activator/map-tr.webp" data-src-tr="../../assets/gestures-activator/map-tr.webp" data-src-en="../../assets/gestures-activator/map-en.webp" alt="" width="960" height="2087" />
+              </div>
+              <div class="console-body">
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span> glmboys --module gestures-activator --troubleshoot</div>
+                <div class="console-output success">[HELP] <span class="t-tr">çalışmıyor</span><span class="t-en">troubleshoot</span></div>
+                <p class="console-output"><span class="t-tr">Ana ekrandaki yetkilendirme durumunu ve erişilebilirlik hizmetini kontrol edin. Hareketler ekranında ilgili bölgenin etkin olduğundan emin olun. Menüden Canlı Tanılama’yı açıp hareketi yeniden deneyin.</span><span class="t-en">Check authorization on the home screen and verify the accessibility service is enabled. Make sure the zone is enabled in Gestures. Open Live Diagnostics from the menu and try the gesture again.</span></p>
+                <div class="console-line" aria-hidden="true"><span class="console-prompt">&gt;</span><span class="console-cursor"></span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="connect-section" id="connect">
         <div class="terminal-connect-card">
           <div class="terminal-top"><span>glmboys@system-core: ~ // HGA</span><span>STATUS: UPCOMING</span></div>
@@ -299,6 +424,7 @@
         <button type="button" class="close" aria-label="Kapat" data-label-tr="Kapat" data-label-en="Close">×</button>
       </div>
     </dialog>
+    <script src="../help.js" defer></script>
     <script src="../media.js?v=3" defer></script>
     <script src="../../i18n.js?v=wide" defer></script>
   </body>
