@@ -44,7 +44,10 @@
     var labelled = document.querySelectorAll('[data-label-tr][data-label-en]');
     for (var i = 0; i < labelled.length; i++) {
       var label = labelled[i].getAttribute('data-label-' + lang);
-      if (label) labelled[i].setAttribute('aria-label', label);
+      if (label) {
+        labelled[i].setAttribute('aria-label', label);
+        if (labelled[i].tagName === 'IMG') labelled[i].alt = label;
+      }
     }
 
     /* Media that exists in both languages, such as the DraftCalc hero reel.
@@ -93,7 +96,14 @@
   }
 
   function init() {
-    setLang(read(), false);
+    // Keep links to the former bilingual DraftCalc sections working.
+    var section = document.getElementById(location.hash.slice(1));
+    if (section && section.matches('section#english, section#turkce')) {
+      setLang(section.lang, true);
+      history.replaceState(null, '', location.pathname + location.search);
+    } else {
+      setLang(read(), false);
+    }
     if (document.querySelector('[data-wide-src-tr]')) {
       narrowScreen.addEventListener('change', function () {
         applyAttributes(document.documentElement.lang);

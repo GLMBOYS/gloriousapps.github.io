@@ -1,12 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — DraftCalc</title>
+<title>Gizlilik Politikası — DraftCalc</title>
 <meta name="description" content="Privacy policy for DraftCalc, the feet-inch-fraction calculator by GLMBOYS. The app collects no personal data.">
 <link rel="icon" type="image/png" href="../../assets/draftcalc/draftcalc-icon.png">
 <meta name="robots" content="index, follow">
+<link rel="stylesheet" href="../../i18n.css">
+    <script>
+      (function () {
+        var lang = 'tr';
+        try {
+          var stored = localStorage.getItem('glmboys-lang') || localStorage.getItem('gloriousapps-lang');
+          if (stored === 'tr' || stored === 'en') lang = stored;
+        } catch (e) {}
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.setAttribute('lang', lang);
+      })();
+    </script>
+<script defer src="../../i18n.js?v=langs"></script>
+<noscript><style>.lang-switch { display: none; } html:not([data-lang]) section.t-en { display: block !important; }</style></noscript>
 <style>
   :root {
     --accent: #389d8f;
@@ -44,28 +58,27 @@
   ul { padding-left: 1.2rem; }
   li { margin: .3rem 0; }
   a { color: var(--accent); }
-  .langbar { margin: 0 0 2rem; font-size: .9rem; }
-  .langbar a { margin-right: .9rem; }
+  .lang-switch { margin-bottom: 2rem; --lang-bg: transparent; --lang-ink: var(--muted); --lang-border: var(--rule); }
+  .lang-switch button:hover { text-decoration: underline; color: var(--muted); }
   .backlink { margin: 0 0 1.75rem; font-size: .9rem; }
   .backlink a { text-decoration: none; }
   .backlink a:hover { text-decoration: underline; }
   footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .85rem; }
-  section[lang="tr"] { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
 </style>
 </head>
-<body>
+<body data-doc-tr="Gizlilik Politikası — DraftCalc" data-doc-en="Privacy Policy — DraftCalc">
 <main>
 
   <p class="backlink"><a href="../">&larr; DraftCalc</a></p>
 
-  <header>
+  <div class="lang-switch" role="group" data-label-tr="Dil seçimi" data-label-en="Language selection" aria-label="Dil seçimi">
+        <button type="button" data-lang-set="tr" aria-pressed="true">TR</button>
+        <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+
+  <section id="english" class="t-en" lang="en">
     <h1>Privacy Policy — DraftCalc</h1>
     <p class="sub">Last updated: 18 December 2026</p>
-  </header>
-
-  <p class="langbar"><a href="#english">English</a><a href="#turkce">Türkçe</a></p>
-
-  <section id="english" lang="en">
 
     <p class="lede">DraftCalc (&ldquo;the app&rdquo;) is published by GLMBOYS.</p>
 
@@ -129,7 +142,7 @@
 
   </section>
 
-  <section id="turkce" lang="tr">
+  <section id="turkce" class="t-tr" lang="tr">
 
     <h1>Gizlilik Politikası — DraftCalc</h1>
     <p class="sub">Son güncelleme: 18 Aralık 2026</p>
@@ -198,7 +211,7 @@
   </section>
 
   <footer>
-    <p><a href="../">DraftCalc</a> · <a href="../terms/">Terms of Service</a> · <a href="../../">GLMBOYS</a></p>
+    <p><a href="../">DraftCalc</a> · <a href="../terms/"><span class="t-tr">Hizmet Şartları</span><span class="t-en">Terms of Service</span></a> · <a href="../../">GLMBOYS</a></p>
   </footer>
 
 </main>
