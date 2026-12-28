@@ -10,23 +10,25 @@
   --dc-primary: #f45d5d;
   --dc-secondary: #fcd35f;
   --dc-accent: #389d8f;
-  --dc-accent-bright: #3fcbb7;
+  --dc-accent-bright: #65e9ec;
   --dc-surface: #2d3136;
   --dc-surface-dark: #23272b;
-  --dc-bg: #1a1d21;
+  --dc-bg: #080e1c;
   --dc-display: #111315;
   --dc-blue: #2f6ea5;
 
   --dc-ink: #f3f5f7;
   --dc-text: #d7dee5;
-  --dc-sub: #9aa5b1;
-  --dc-dim: #6b7682;
-  --dc-rule: #32383f;
+  --dc-sub: #b1c0d8;
+  --dc-dim: #91a4c2;
+  --dc-rule: #aecfff35;
 
-  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --dc-radius: 14px;
+  --dc-radius: clamp(20px, 2vw, 30px);
+  --panel: linear-gradient(132deg, #192943ec, #0d172af5);
+  --gradient: linear-gradient(110deg, #73f4cc, #66deff 60%, #b6abff);
   --dc-shadow: 0 24px 54px rgba(0, 0, 0, 0.42);
 
   --lang-border: rgba(154, 165, 177, 0.3);
@@ -56,9 +58,11 @@ body {
   line-height: 1.65;
   overflow-x: hidden;
   background-image:
-    radial-gradient(circle at 12% -5%, rgba(25, 116, 215, 0.28), transparent 38%),
-    radial-gradient(circle at 92% 8%, rgba(56, 157, 143, 0.22), transparent 36%),
-    radial-gradient(circle at 70% 100%, rgba(136, 55, 164, 0.16), transparent 42%);
+    radial-gradient(ellipse 60% 690px at 85% 220px, #4742ad42, transparent),
+    radial-gradient(ellipse 56% 530px at 12% 140px, #007c882a, transparent),
+    linear-gradient(#acdfff08 1px, transparent 1px),
+    linear-gradient(90deg, #acdfff08 1px, transparent 1px);
+  background-size: auto, auto, 40px 40px, 40px 40px;
   background-attachment: fixed;
 }
 
@@ -93,7 +97,7 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.85rem clamp(1rem, 5vw, 2.5rem);
-  background: rgba(26, 29, 33, 0.82);
+  background: #0a1324ed;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--dc-rule);
@@ -159,7 +163,7 @@ a {
 
 /* --- Hero ----------------------------------------------------------------- */
 .dc-hero {
-  padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: clamp(2rem, 5vw, 3.5rem);
@@ -321,19 +325,10 @@ a {
   border-radius: 18px;
 }
 
-/* The hero reel is decoration: anyone who has asked their system to cut motion
-   gets the poster frame instead, which carries the same headline. */
+.dc-device .dc-device-still { display: none; }
 @media (prefers-reduced-motion: reduce) {
-  .dc-device video {
-    display: none;
-  }
-  .dc-device .dc-device-still {
-    display: block;
-  }
-}
-
-.dc-device .dc-device-still {
-  display: none;
+  .dc-device video { display: none; }
+  .dc-device .dc-device-still { display: block; }
 }
 
 /* --- Key strip: the keypad's colour language, used as a divider ---------- */
@@ -354,7 +349,7 @@ a {
 
 /* --- Sections ------------------------------------------------------------- */
 .dc-section {
-  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+  padding-block: clamp(1.75rem, 3.5vw, 3rem);
 }
 
 .dc-section-head {
@@ -447,7 +442,7 @@ a {
 .dc-pro-list {
   margin-top: 1.4rem;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
   gap: 0.9rem;
   list-style: none;
 }
@@ -487,18 +482,13 @@ a {
   gap: 1.1rem;
 }
 
-/* Six shots: auto-fit would make five columns on a wide screen and leave the
-   sixth alone on a row of its own. Three columns divide them evenly, and the
-   screens are big enough to read. */
 @media (min-width: 720px) {
   .dc-shots {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
-.dc-shot figure {
-  margin: 0;
-}
+
 
 .dc-shot img {
   display: block;
@@ -521,14 +511,8 @@ a {
 /* --- Platform & shortcuts ------------------------------------------------- */
 .dc-split {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
   gap: 1.1rem;
-}
-
-/* While the keyboard-shortcut panel is held back for the desktop release, the
-   release-details panel stands alone and should not stretch the full width. */
-.dc-split.single {
-  grid-template-columns: minmax(0, 560px);
 }
 
 .dc-panel {
@@ -725,7 +709,7 @@ a {
 .dc-footer {
   margin-top: 2rem;
   border-top: 1px solid var(--dc-rule);
-  padding: 1.5rem 0 2.2rem;
+  padding-block: 1.5rem 2.2rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -779,4 +763,104 @@ a {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Android workspace palette and DraftCalc Pro details */
+[id] { scroll-margin-top: 82px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--dc-accent-bright); outline-offset: 4px; }
+.dc-header { padding-inline: max(4vw, (100vw - 1260px) / 2); }
+.dc-nav a[href="#survey"] { color: var(--dc-accent-bright); }
+.dc-hero h1 { font-size: clamp(2.4rem,5vw,4.15rem); letter-spacing: -.055em; font-weight: 800; }
+.dc-hero h1 em, .survey h3 {
+  background: var(--gradient);
+  background-clip: text;
+  color: transparent;
+  padding-bottom: .1em;
+}
+.dc-hero h1 em { display: block; }
+.dc-expression { border-radius: 16px; background: #091323ce; }
+.dc-expression::before { content: ">"; color: var(--dc-accent-bright); }
+.dc-btn { border-radius: 999px; font-weight: 800; }
+.dc-btn.primary { background: linear-gradient(115deg,#75f4cb,#71ddff); box-shadow: 0 6px 26px #4ce5df24; }
+.dc-btn.primary:hover { filter: brightness(1.12); }
+.dc-device { background: var(--panel); border-radius: 32px; }
+.dc-device video, .dc-device img { border-radius: 22px; }
+.dc-section-head .dc-eyebrow, .dc-eyebrow { color: var(--dc-accent-bright); }
+.dc-feature, .dc-panel, .dc-desktop, .dc-privacy, .dc-pro {
+  background: var(--panel);
+  border: 1px solid var(--dc-rule);
+  border-radius: var(--dc-radius);
+  box-shadow: inset 0 1px 0 #ffffff0a, 0 16px 48px #01071840;
+}
+.dc-pro { background: linear-gradient(130deg,#112e3c,#111a32 56%); border-color: #75f4cb44; }
+.dc-pro-head h2 { line-height: 1.25; }
+.pro-summary { margin-top: .65rem; color: var(--dc-sub); }
+.dc-pro-list li { border-radius: 16px; background: #09132399; }
+.dc-pro-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.survey {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(20px,3vw,42px);
+  align-items: center;
+  margin-top: 26px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid #75f4cb44;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 100% 10%,#1e425f66,transparent 70%),#0a1528;
+}
+.survey h3 { font-size: clamp(1.6rem,3vw,2.4rem); line-height: 1.16; letter-spacing: -.04em; margin-top: 12px; }
+.survey ol { padding-left: 1.6rem; }
+.survey li { margin-top: 1rem; font-size: .91rem; color: var(--dc-sub); }
+.survey li::marker { color: var(--dc-accent-bright); font: 500 .9rem var(--font-mono); }
+.survey strong { display: block; font-size: 1rem; color: var(--dc-ink); margin-bottom: 3px; }
+.survey img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--dc-rule); }
+.survey figcaption, .dc-shot figcaption { font: 500 .8rem/1.5 var(--font-mono); color: var(--dc-sub); margin-top: .8rem; text-align: center; }
+.updates ul { margin: 14px 0 0 18px; color: var(--dc-sub); font-size: .92rem; }
+.updates li { margin-block: 12px; }
+.updates li::marker { color: var(--dc-accent-bright); }
+.dc-shot { background: var(--panel); border: 1px solid var(--dc-rule); border-radius: 24px; padding: 16px; }
+.dc-shot button, .dc-viewer button {
+  border: 1px solid var(--dc-rule);
+  border-radius: 16px;
+  color: var(--dc-accent-bright);
+  background: #080e1c;
+  cursor: pointer;
+}
+.dc-shot button { display: block; position: relative; width: 100%; cursor: zoom-in; overflow: hidden; }
+.dc-shot img { border: 0; border-radius: 0; }
+.dc-shot button:hover, .dc-viewer button:hover { border-color: var(--dc-accent-bright); }
+.dc-shot button span { position: absolute; right: 8px; bottom: 8px; border-radius: 50%; background: #142139; width: 32px; line-height: 32px; font-size: 1.3rem; }
+.dc-viewer { margin: auto; background: #0e192b; color: white; width: min(96vw, 540px); max-height: 98dvh; border-radius: 22px; border: 1px solid var(--dc-rule); }
+.dc-viewer::backdrop { background: #020610ed; }
+.dc-viewer img { display: block; max-width: 100%; max-height: calc(96dvh - 90px); margin: auto; }
+.dc-viewer div { display: flex; align-items: center; padding: 8px; gap: 6px; }
+.dc-viewer strong { flex: 1; text-align: center; font-size: .9rem; }
+.dc-viewer button { width: 44px; height: 44px; font-size: 1.3rem; }
+html:has(.dc-viewer[open]) { overflow: hidden; }
+@media (min-width: 1030px) {
+  .dc-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+}
+@media (max-width: 980px) {
+  .dc-nav { gap: 12px; }
+}
+@media (max-width: 880px) {
+  .survey { grid-template-columns: minmax(0,1fr); }
+  .survey figure { width: min(100%,500px); justify-self: center; }
+  .dc-hero { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 620px) {
+  .dc-cta-row { gap: 8px; }
+  .dc-cta-row a { padding: 13px 12px; font-size: .8rem; }
+  .dc-pro, .dc-desktop, .dc-panel { padding: 18px; }
+  .dc-pro-list, .dc-desktop { grid-template-columns: minmax(0,1fr); }
+  .dc-status { font-size: .61rem; letter-spacing: .04em; }
+  .dc-hero h1 { font-size: clamp(2rem,9vw,3rem); }
+  .dc-expression { padding: 12px; gap: 6px; font-size: .8rem; }
+  .dc-specs li { gap: 6px; }
+  .dc-nav { display: none; }
+  .dc-header { gap: 6px; }
+  .dc-shot { max-width: 370px; margin: auto; }
+}
+@media (forced-colors: active) {
+  .dc-hero h1 em, .survey h3 { color: CanvasText; }
 }

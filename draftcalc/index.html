@@ -3,23 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="DraftCalc, metrik ve imperial ölçüleri aynı uygulamada toplar; feet ve inch tek hesapta birleşir. Ücretsiz ölçü, alan, hacim ve iş geçmişi; Pro ile çatı, merdiven, metraj, kesim listesi ve teklifler." />
+    <meta name="description" content="DraftCalc ile metrik ve imperial ölçülerle hesap yapın. Pro ile rölöve çizin, ölçülü DXF dışa aktarın ve ölçü eklediğiniz fotoğrafları paylaşın." />
     <meta name="author" content="Kadir Öztürk" />
-    <meta name="theme-color" content="#1a1d21" />
-    <title>DraftCalc — Metrik ve Imperial Yapı Hesap Makinesi</title>
+    <meta name="theme-color" content="#080e1c" />
+    <title>DraftCalc — Yapı Hesap Makinesi ve Rölöve</title>
 
     <link rel="canonical" href="https://glmboys.tr/draftcalc/" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DraftCalc // GLMBOYS" />
     <meta property="og:url" content="https://glmboys.tr/draftcalc/" />
-    <meta property="og:title" content="DraftCalc — Metrik ve Imperial Yapı Hesap Makinesi" />
-    <meta property="og:description" content="Metrik ve imperial ölçülerle hesap yapın. Ücretsiz araçlar ve Pro ile çatı, merdiven, metraj, kesim listesi ve teklif." />
+    <meta property="og:title" content="DraftCalc — Yapı Hesap Makinesi ve Rölöve" />
+    <meta property="og:description" content="DraftCalc ile metrik ve imperial ölçülerle hesap yapın. Pro ile rölöve çizin, ölçülü DXF dışa aktarın ve ölçü eklediğiniz fotoğrafları paylaşın." />
     <meta property="og:image" content="https://glmboys.tr/assets/draftcalc/draftcalc-icon.png" />
     <meta property="og:image:alt" content="DraftCalc" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="DraftCalc — Metrik ve Imperial Yapı Hesap Makinesi" />
-    <meta name="twitter:description" content="Metrik ve imperial ölçüler, iş geçmişi, kesim listesi ve teklif tek hesap makinesinde." />
+    <meta name="twitter:title" content="DraftCalc — Yapı Hesap Makinesi ve Rölöve" />
+    <meta name="twitter:description" content="DraftCalc ile metrik ve imperial ölçülerle hesap yapın. Pro ile rölöve çizin, ölçülü DXF dışa aktarın ve ölçü eklediğiniz fotoğrafları paylaşın." />
     <meta name="twitter:image" content="https://glmboys.tr/assets/draftcalc/draftcalc-icon.png" />
 
     <link rel="icon" type="image/png" href="../assets/draftcalc/draftcalc-icon.png" />
@@ -27,8 +27,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=11" />
     <link rel="stylesheet" href="../i18n.css" />
 
     <script>
@@ -44,8 +44,8 @@
     </script>
   </head>
   <body
-    data-doc-tr="DraftCalc — Metrik ve Imperial Yapı Hesap Makinesi"
-    data-doc-en="DraftCalc — Metric &amp; Imperial Builder Calculator"
+    data-doc-tr="DraftCalc — Yapı Hesap Makinesi ve Rölöve"
+    data-doc-en="DraftCalc — Construction Calculator and Measured Surveys"
   >
     <header class="dc-header">
       <a class="dc-logo" href="./">
@@ -55,6 +55,7 @@
       <nav class="dc-nav" data-label-tr="Sayfa içi gezinme" data-label-en="Page navigation" aria-label="Sayfa içi gezinme">
         <a href="#features"><span class="t-tr">Ücretsiz</span><span class="t-en">Free</span></a>
         <a href="#pro"><span class="t-tr">Pro</span><span class="t-en">Pro</span></a>
+        <a href="#survey"><span class="t-tr">Rölöve</span><span class="t-en">Survey</span></a>
         <a href="#screens"><span class="t-tr">Ekranlar</span><span class="t-en">Screens</span></a>
         <a href="#platforms"><span class="t-tr">Platformlar</span><span class="t-en">Platforms</span></a>
         <a href="#desktop"><span class="t-tr">Masaüstü</span><span class="t-en">Desktop</span></a>
@@ -65,7 +66,7 @@
           <button type="button" data-lang-set="tr" aria-pressed="true">TR</button>
           <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
         </div>
-        <a class="dc-back" href="../">
+        <a class="dc-back" href="../" aria-label="Tüm uygulamalar" data-label-tr="Tüm uygulamalar" data-label-en="All apps">
           <span aria-hidden="true">←</span>
           <span class="t-tr">TÜM UYGULAMALAR</span>
           <span class="t-en">ALL APPS</span>
@@ -79,47 +80,31 @@
         <div>
           <span class="dc-status">
             <span class="dot" aria-hidden="true"></span>
-            <span class="t-tr">v1.0.0-beta9 · YAKINDA GOOGLE PLAY'DE</span>
-            <span class="t-en">v1.0.0-beta9 · COMING SOON ON GOOGLE PLAY</span>
+            <span class="t-tr">v1.0.0-beta11 · YAKINDA GOOGLE PLAY'DE</span>
+            <span class="t-en">v1.0.0-beta11 · COMING SOON ON GOOGLE PLAY</span>
           </span>
 
-          <h1 class="t-tr">Metrik ve imperial ölçüler, <em>aynı uygulamada</em>.</h1>
-          <h1 class="t-en">Metric and imperial measurements, <em>in one app</em>.</h1>
+          <h1 class="t-tr">Sahada ölçün, <em>planınızı çizin.</em></h1>
+          <h1 class="t-en">Measure on site, <em>draw your plan.</em></h1>
 
           <p class="lede">
-            <span class="t-tr">
-              Feet ve inch'i tek hesapta toplayın; metre ve santimetre de aynı şekilde çalışır.
-              Ölçü sistemini Ayarlar'dan seçersiniz. Ücretsiz sürümde ölçü, alan, hacim ve iş
-              geçmişi var. Pro ile çatı, merdiven, metraj, kesim listesi ve teklif araçları açılır.
-            </span>
-            <span class="t-en">
-              Add feet and inches in a single calculation; metres and centimetres work the same
-              way. You choose the unit system in Settings. The free version covers measurement,
-              area, volume and job history. Pro adds roof, stairs, take-off, cut lists and quotes.
-            </span>
+            <span class="t-tr">DraftCalc ile metrik ve imperial birimlerde uzunluk, alan ve hacim hesaplayın. Pro’da odanın rölövesini çizin, kapı ve pencereleri yerleştirin ve ölçülü planı DXF olarak dışa aktarın.</span><span class="t-en">Use DraftCalc to calculate length, area and volume in metric or imperial units. With Pro, draw a measured floor plan, position doors and windows, and export a dimensioned DXF file.</span>
           </p>
 
           <div class="dc-expression" aria-hidden="true">
-            <span>5 &times; 5 INCH</span>
+            <span>450 cm × 320 cm</span>
             <span class="eq">=</span>
-            <span class="out">2 FEET 1 INCH</span>
+            <span class="out"><span class="t-tr">14,4 m²</span><span class="t-en">14.4 m²</span></span>
           </div>
 
           <div class="dc-cta-row">
-            <span class="dc-btn pending">
-              <span aria-hidden="true">▶</span>
-              <span class="t-tr">GOOGLE PLAY'DE YAKINDA</span>
-              <span class="t-en">SOON ON GOOGLE PLAY</span>
-            </span>
-            <a class="dc-btn ghost" href="#features">
-              <span class="t-tr">ÜCRETSİZ ÖZELLİKLER</span>
-              <span class="t-en">EXPLORE FREE FEATURES</span>
-            </a>
+            <a class="dc-btn primary" href="#survey"><span class="t-tr">Pro’da rölöveyi keşfet ↓</span><span class="t-en">Explore Pro Survey ↓</span></a>
+            <a class="dc-btn ghost" href="#features"><span class="t-tr">Ücretsiz özellikler</span><span class="t-en">Free features</span></a>
           </div>
 
           <p class="dc-note">
-            <span class="t-tr">Sürüm 1.0.0-beta9 · kapalı test aşamasında · Android 8.0+ · masaüstü sürümü yakında</span>
-            <span class="t-en">Version 1.0.0-beta9 · in closed testing · Android 8.0+ · desktop version coming</span>
+            <span class="t-tr">Sürüm 1.0.0-beta11 · kapalı test aşamasında · Android 7.0+ · masaüstü sürümü yakında</span>
+            <span class="t-en">Version 1.0.0-beta11 · in closed testing · Android 7.0+ · desktop version coming</span>
           </p>
         </div>
 
@@ -127,20 +112,20 @@
           <video
             width="540" height="960"
             autoplay muted loop playsinline preload="metadata"
-            poster="../assets/draftcalc/draftcalc-hero-tr.jpg"
-            src="../assets/draftcalc/draftcalc-hero-tr.mp4"
-            data-src-tr="../assets/draftcalc/draftcalc-hero-tr.mp4"
-            data-src-en="../assets/draftcalc/draftcalc-hero-en.mp4"
-            data-poster-tr="../assets/draftcalc/draftcalc-hero-tr.jpg"
-            data-poster-en="../assets/draftcalc/draftcalc-hero-en.jpg"
+            poster="../assets/draftcalc/draftcalc-hero-tr.jpg?v=40s"
+            src="../assets/draftcalc/draftcalc-hero-tr.mp4?v=40s"
+            data-src-tr="../assets/draftcalc/draftcalc-hero-tr.mp4?v=40s"
+            data-src-en="../assets/draftcalc/draftcalc-hero-en.mp4?v=40s"
+            data-poster-tr="../assets/draftcalc/draftcalc-hero-tr.jpg?v=40s"
+            data-poster-en="../assets/draftcalc/draftcalc-hero-en.jpg?v=40s"
             data-label-tr="DraftCalc tanıtım videosu"
             data-label-en="The DraftCalc promo video"
             aria-label="DraftCalc tanıtım videosu"
           ></video>
           <img
             class="dc-device-still"
-            src="../assets/draftcalc/shot-calculator.jpg"
-            width="540" height="1028" loading="lazy"
+            src="../assets/draftcalc/calculator-tr.webp" data-src-tr="../assets/draftcalc/calculator-tr.webp" data-src-en="../assets/draftcalc/calculator-en.webp"
+            width="900" height="1892" loading="lazy"
             data-label-tr="DraftCalc hesap makinesi ekranı"
             data-label-en="The DraftCalc calculator screen"
             alt="DraftCalc hesap makinesi ekranı"
@@ -169,11 +154,11 @@
           <p>
             <span class="t-tr">
               Metrik ve imperial ölçülerle hesap yapın, sonuçları işinizle birlikte saklayın.
-              Hesap makinesi çevrimdışı çalışır; hesap veya reklam gerekmez.
+              DraftCalc internet bağlantısını beklemeden açılır. Üyelik gerekmez ve reklam gösterilmez.
             </span>
             <span class="t-en">
               Calculate in metric and imperial units and keep results with your job.
-              The calculator works offline, with no account or ads.
+              DraftCalc opens offline without waiting for a connection. No account or ads.
             </span>
           </p>
         </div>
@@ -229,10 +214,10 @@
             <h3><span class="t-tr">Birim dönüşümü</span><span class="t-en">Unit conversion</span></h3>
             <p>
               <span class="t-tr">
-                <code>Conv</code> ile ölçüyü uygun metrik veya imperial birimlerde yeniden gösterin.
+                Çevir tuşuyla birimi değiştirin. Alanı dönüştürdüğünüzde ilk sonuç üst satırda kalır, böylece iki değeri karşılaştırabilirsiniz.
               </span>
               <span class="t-en">
-                Use <code>Conv</code> to show a measurement in other metric or imperial units.
+                Use Conv to change units. When converting an area, the original result stays on the top line so you can compare both values.
               </span>
             </p>
           </article>
@@ -301,22 +286,30 @@
       <section class="wrap dc-section" id="pro">
         <div class="dc-pro">
           <div class="dc-pro-head">
-            <span class="pro-chip" style="font-family: 'Roboto Mono', monospace; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.14em; color: #241a00; background: #fcd35f; border-radius: 999px; padding: 3px 10px;">PRO</span>
+            <span class="pro-chip" style="font-family: var(--font-mono); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.14em; color: #241a00; background: #fcd35f; border-radius: 999px; padding: 3px 10px;">PRO</span>
             <h2 class="t-tr">Pro ile bütün işi planlayın</h2>
             <h2 class="t-en">Plan the whole job with Pro</h2>
           </div>
-          <p style="margin-top: 0.7rem; color: var(--dc-sub); max-width: 46rem;">
-            <span class="t-tr">
-              Pro, tek seferlik satın almayla açılır; abonelik yoktur. Pro Araçlar hesap
-              makinesinin içindeki tam alanlı panelde açılır. Geri düğmesi veya Esc ile
-              hesap makinesine dönün; numaralı araç sekmelerinden işinizi seçin.
-            </span>
-            <span class="t-en">
-              Unlock Pro with one purchase and no subscription. Pro Tools opens in a full-screen
-              panel inside the calculator. Return with Back or Escape, and choose a job tool
-              from the numbered tabs.
-            </span>
-          </p>
+          <p class="pro-summary"><span class="t-tr">Pro araçların tamamı tek seferlik satın almayla açılır. Abonelik gerekmez.</span><span class="t-en">Unlock all Pro tools with a single purchase. No subscription required.</span></p>
+
+          <article id="survey" class="survey">
+            <div>
+              <p class="dc-eyebrow">// PRO 01 · <span class="t-tr">Rölöve</span><span class="t-en">Survey</span></p>
+              <h3><span class="t-tr">Odanın ölçülerinden CAD planına</span><span class="t-en">From room measurements to a CAD plan</span></h3>
+              <ol>
+                <li><strong><span class="t-tr">Duvarları çizin</span><span class="t-en">Draw the walls</span></strong>
+                  <span class="t-tr">İçten veya dıştan ölçümü seçin. Duvar kalınlığını ve gerçek uzunluğu girin. Dik köşelerde 90° kilidini kullanın.</span><span class="t-en">Choose inside or outside measurements. Enter the wall thickness and measured length. Use the 90° lock for square corners.</span></li>
+                <li><strong><span class="t-tr">Köşeleri ve açıklıkları ayarlayın</span><span class="t-en">Adjust corners and openings</span></strong>
+                  <span class="t-tr">Duvarın açısını girin. Boyu düzenlerken hangi köşenin hareket edeceğini seçin. Kapı ve pencereler için genişliği ve köşeye uzaklığı belirtin.</span><span class="t-en">Set the wall angle and choose which corner moves when you change the length. Enter the width of each door or window and its distance from the corner.</span></li>
+                <li><strong><span class="t-tr">Ölçülü DXF alın</span><span class="t-en">Export a dimensioned DXF</span></strong>
+                  <span class="t-tr">Planı 1:1 ölçekte DXF olarak kaydedin ve çizime CAD uygulamanızda devam edin.</span><span class="t-en">Save your plan as a full-scale DXF and continue editing in your CAD software.</span></li>
+              </ol>
+            </div>
+            <figure>
+              <img src="../assets/draftcalc/plan-tr.webp" data-src-tr="../assets/draftcalc/plan-tr.webp" data-src-en="../assets/draftcalc/plan-en.webp" width="1014" height="813" loading="lazy" alt="" />
+              <figcaption><span class="t-tr">Salon · 700 × 500 cm · Kapı ve pencere yerleşimi</span><span class="t-en">Living room · 700 × 500 cm · Door and window positions</span></figcaption>
+            </figure>
+          </article>
 
           <ul class="dc-pro-list">
             <li>
@@ -346,8 +339,8 @@
             </li>
             <li>
               <strong><span class="t-tr">İş fotoğrafları</span><span class="t-en">Job photos</span></strong>
-              <span class="t-tr">Fotoğraflara ölçü pinleri ve çizgileri ekleyip değerleri işinizle birlikte saklayın.</span>
-              <span class="t-en">Add measurement pins and lines to photos and keep their values with the job.</span>
+              <span class="t-tr">Fotoğrafta iki nokta seçin, aralarındaki mesafeyi metrik veya imperial birimlerle girin. Ölçülü fotoğrafı ekibinizle paylaşın.</span>
+              <span class="t-en">Select two points on a photo and enter the distance in metric or imperial units. Share the annotated photo with your team.</span>
             </li>
             <li>
               <strong><span class="t-tr">PDF ve CSV teklifler</span><span class="t-en">PDF and CSV quotes</span></strong>
@@ -403,6 +396,10 @@
             <h3><span class="t-tr">Pro</span><span class="t-en">Pro</span></h3>
             <ul class="dc-specs">
               <li>
+                <span class="t-tr">Rölöve ve ölçülü DXF</span><span class="t-en">Measured plans and DXF export</span>
+                <span class="val">✓</span>
+              </li>
+              <li>
                 <span class="t-tr">Çatı, merdiven, metraj, maliyet</span><span class="t-en">Roof, stairs, take-off, cost</span>
                 <span class="val">✓</span>
               </li>
@@ -447,70 +444,85 @@
           <h2 class="t-tr">Uygulamadan görüntüler</h2>
           <h2 class="t-en">Straight from the app</h2>
           <p>
-            <span class="t-tr">Hesap makinesi ücretsizdir; çatı, merdiven, metraj ve kesim listesi Pro Araçlar'dadır.</span>
-            <span class="t-en">The calculator is free; roof, stairs, take-off and cut list are in Pro Tools.</span>
+            <span class="t-tr">Ayrıntıları görmek için bir ekran görüntüsü seçin.</span><span class="t-en">Select a screenshot to see the details.</span>
           </p>
         </div>
-
         <div class="dc-shots">
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-calculator.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Ücretsiz · Hesap makinesi</span>
-                <span class="t-en">Free · Calculator</span>
-              </figcaption>
-            </figure>
-          </div>
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-roof.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Pro · Çatı &amp; mertek</span>
-                <span class="t-en">Pro · Roof &amp; rafters</span>
-              </figcaption>
-            </figure>
-          </div>
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-stairs.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Pro · Merdiven</span>
-                <span class="t-en">Pro · Stairs</span>
-              </figcaption>
-            </figure>
-          </div>
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-takeoff.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Pro · Metraj &amp; maliyet</span>
-                <span class="t-en">Pro · Take-off &amp; cost</span>
-              </figcaption>
-            </figure>
-          </div>
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-cutlist.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Pro · Kesim listesi</span>
-                <span class="t-en">Pro · Cut list</span>
-              </figcaption>
-            </figure>
-          </div>
-          <div class="dc-shot">
-            <figure>
-              <img src="../assets/draftcalc/shot-prism.jpg" alt="" width="540" height="1028" loading="lazy" />
-              <figcaption>
-                <span class="t-tr">Pro · Prism teması</span>
-                <span class="t-en">Pro · Prism theme</span>
-              </figcaption>
-            </figure>
-          </div>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-calculator">
+              <img src="../assets/draftcalc/calculator-tr.webp" data-src-tr="../assets/draftcalc/calculator-tr.webp" data-src-en="../assets/draftcalc/calculator-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-calculator"><span class="t-tr">Alan dönüşümü</span><span class="t-en">Area conversion</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-survey">
+              <img src="../assets/draftcalc/survey-tr.webp" data-src-tr="../assets/draftcalc/survey-tr.webp" data-src-en="../assets/draftcalc/survey-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-survey"><span class="t-tr">Pro · Rölöve ayarları</span><span class="t-en">Pro · Survey settings</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-door">
+              <img src="../assets/draftcalc/door-tr.webp" data-src-tr="../assets/draftcalc/door-tr.webp" data-src-en="../assets/draftcalc/door-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-door"><span class="t-tr">Pro · Kapı yerleşimi</span><span class="t-en">Pro · Door placement</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-photo">
+              <img src="../assets/draftcalc/photo-tr.webp" data-src-tr="../assets/draftcalc/photo-tr.webp" data-src-en="../assets/draftcalc/photo-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-photo"><span class="t-tr">Pro · Ölçülü fotoğraf</span><span class="t-en">Pro · Annotated photo</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-roof">
+              <img src="../assets/draftcalc/roof-tr.webp" data-src-tr="../assets/draftcalc/roof-tr.webp" data-src-en="../assets/draftcalc/roof-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-roof"><span class="t-tr">Pro · Çatı ve mertek</span><span class="t-en">Pro · Roof and rafters</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-stairs">
+              <img src="../assets/draftcalc/stairs-tr.webp" data-src-tr="../assets/draftcalc/stairs-tr.webp" data-src-en="../assets/draftcalc/stairs-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-stairs"><span class="t-tr">Pro · Merdiven</span><span class="t-en">Pro · Stairs</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-takeoff">
+              <img src="../assets/draftcalc/takeoff-tr.webp" data-src-tr="../assets/draftcalc/takeoff-tr.webp" data-src-en="../assets/draftcalc/takeoff-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-takeoff"><span class="t-tr">Pro · Metraj ve maliyet</span><span class="t-en">Pro · Take-off and cost</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-cut">
+              <img src="../assets/draftcalc/cut-tr.webp" data-src-tr="../assets/draftcalc/cut-tr.webp" data-src-en="../assets/draftcalc/cut-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-cut"><span class="t-tr">Pro · Kesim listesi</span><span class="t-en">Pro · Cut list</span></figcaption>
+          </figure>
+          <figure class="dc-shot">
+            <button type="button" aria-haspopup="dialog" aria-labelledby="caption-prism">
+              <img src="../assets/draftcalc/prism-tr.webp" data-src-tr="../assets/draftcalc/prism-tr.webp" data-src-en="../assets/draftcalc/prism-en.webp" alt="" width="900" height="1892" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>
+            <figcaption id="caption-prism"><span class="t-tr">Pro · Prism teması</span><span class="t-en">Pro · Prism theme</span></figcaption>
+          </figure>
         </div>
+        <dialog class="dc-viewer" aria-labelledby="shot-title">
+          <img alt="" />
+          <div>
+            <button type="button" data-step="-1" aria-label="Önceki" data-label-tr="Önceki" data-label-en="Previous">←</button>
+            <strong id="shot-title" aria-live="polite"></strong>
+            <button type="button" data-step="1" aria-label="Sonraki" data-label-tr="Sonraki" data-label-en="Next">→</button>
+            <button type="button" class="close" aria-label="Kapat" data-label-tr="Kapat" data-label-en="Close">×</button>
+          </div>
+        </dialog>
       </section>
 
-      <!-- PLATFORMS -->
       <section class="wrap dc-section" id="platforms">
         <div class="dc-section-head">
           <p class="dc-eyebrow">
@@ -521,13 +533,13 @@
           <h2 class="t-en">Android first, desktop next</h2>
         </div>
 
-        <div class="dc-split single">
+        <div class="dc-split">
           <div class="dc-panel">
             <h3><span class="t-tr">Sürüm bilgileri</span><span class="t-en">Release details</span></h3>
             <ul class="dc-specs">
               <li>
                 <span class="t-tr">Android sürümü</span><span class="t-en">Android version</span>
-                <span class="val">v1.0.0-beta9</span>
+                <span class="val">v1.0.0-beta11</span>
               </li>
               <li>
                 <span class="t-tr">Masaüstü sürümü</span><span class="t-en">Desktop version</span>
@@ -536,7 +548,7 @@
               </li>
               <li>
                 <span class="t-tr">En düşük Android</span><span class="t-en">Minimum Android</span>
-                <span class="val">8.0+ (API 26)</span>
+                <span class="val">7.0+ (API 24)</span>
               </li>
               <li>
                 <span class="t-tr">Durum</span><span class="t-en">Status</span>
@@ -561,8 +573,16 @@
             </p>
           </div>
 
-          <!-- The keyboard-shortcut panel goes here once the desktop version ships.
-               Its styles (.dc-keys, kbd) are kept in style.css for that. -->
+          <article class="dc-panel updates">
+            <p class="dc-eyebrow">// beta11</p>
+            <h3><span class="t-tr">Bu sürümde neler yeni?</span><span class="t-en">What’s new in this release?</span></h3>
+            <ul>
+              <li><span class="t-tr">Pro’da içten veya dıştan ölçün, rölöve çizin ve ölçülü DXF alın.</span><span class="t-en">Measure inside or outside walls, draw a floor plan and export a dimensioned DXF with Pro.</span></li>
+              <li><span class="t-tr">Fotoğraflara ölçü ekleyip iş arkadaşlarınızla paylaşın.</span><span class="t-en">Add dimensions to job photos and share them with your team.</span></li>
+              <li><span class="t-tr">Alan dönüşümünde ilk sonucu ve yeni değeri birlikte görün.</span><span class="t-en">Compare the original area with the converted value on the same screen.</span></li>
+              <li><span class="t-tr">Geçmiş ve Sil tuşlarının etiketleri artık daha okunaklı.</span><span class="t-en">The History and Delete buttons are now easier to read.</span></li>
+            </ul>
+          </article>
         </div>
       </section>
 
@@ -644,8 +664,8 @@
               <span class="dc-window-title">DraftCalc</span>
             </div>
             <img
-              src="../assets/draftcalc/shot-desktop.jpg"
-              width="800" height="505" loading="lazy"
+              src="../assets/draftcalc/desktop-tr.webp" data-src-tr="../assets/draftcalc/desktop-tr.webp" data-src-en="../assets/draftcalc/desktop-en.webp"
+              width="1440" height="907" loading="lazy"
               data-label-tr="DraftCalc masaüstü yerleşimi: solda sonuç, ortada tuş takımı, sağda işlem şeridi"
               data-label-en="DraftCalc desktop layout: result on the left, keypad in the middle, action rail on the right"
               alt="DraftCalc masaüstü yerleşimi: solda sonuç, ortada tuş takımı, sağda işlem şeridi"
@@ -680,6 +700,7 @@
       </div>
     </main>
 
+    <script src="gallery.js" defer></script>
     <script src="../i18n.js" defer></script>
   </body>
 </html>
