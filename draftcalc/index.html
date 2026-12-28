@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=11" />
+    <link rel="stylesheet" href="style.css?v=12" />
     <link rel="stylesheet" href="../i18n.css" />
 
     <script>
@@ -112,8 +112,10 @@
           <video
             width="540" height="960"
             autoplay muted loop playsinline preload="metadata"
-            poster="../assets/draftcalc/draftcalc-hero-tr.jpg?v=40s"
-            src="../assets/draftcalc/draftcalc-hero-tr.mp4?v=40s"
+            data-wide-src-tr="../assets/draftcalc/draftcalc-wide-tr.mp4"
+            data-wide-src-en="../assets/draftcalc/draftcalc-wide-en.mp4"
+            data-wide-poster-tr="../assets/draftcalc/draftcalc-wide-tr.jpg"
+            data-wide-poster-en="../assets/draftcalc/draftcalc-wide-en.jpg"
             data-src-tr="../assets/draftcalc/draftcalc-hero-tr.mp4?v=40s"
             data-src-en="../assets/draftcalc/draftcalc-hero-en.mp4?v=40s"
             data-poster-tr="../assets/draftcalc/draftcalc-hero-tr.jpg?v=40s"
@@ -122,6 +124,12 @@
             data-label-en="The DraftCalc promo video"
             aria-label="DraftCalc tanıtım videosu"
           ></video>
+          <noscript>
+            <video autoplay muted loop playsinline>
+              <source media="(max-width: 880px)" src="../assets/draftcalc/draftcalc-hero-tr.mp4?v=40s" />
+              <source src="../assets/draftcalc/draftcalc-wide-tr.mp4" />
+            </video>
+          </noscript>
           <img
             class="dc-device-still"
             src="../assets/draftcalc/calculator-tr.webp" data-src-tr="../assets/draftcalc/calculator-tr.webp" data-src-en="../assets/draftcalc/calculator-en.webp"
@@ -701,6 +709,6 @@
     </main>
 
     <script src="gallery.js" defer></script>
-    <script src="../i18n.js" defer></script>
+    <script src="../i18n.js?v=wide" defer></script>
   </body>
 </html>

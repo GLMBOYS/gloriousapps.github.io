@@ -9,6 +9,7 @@
   var STORAGE_KEY = 'glmboys-lang';
   var LEGACY_STORAGE_KEY = 'gloriousapps-lang';
   var DEFAULT_LANG = 'tr';
+  var narrowScreen = window.matchMedia('(max-width: 880px)');
 
   function read() {
     try {
@@ -52,10 +53,12 @@
     var media = document.querySelectorAll('[data-src-tr][data-src-en]');
     for (var m = 0; m < media.length; m++) {
       var el = media[m];
-      var poster = el.getAttribute('data-poster-' + lang);
+      var prefix = !narrowScreen.matches && el.hasAttribute('data-wide-src-' + lang)
+        ? 'data-wide-' : 'data-';
+      var poster = el.getAttribute(prefix + 'poster-' + lang);
       if (poster) el.setAttribute('poster', poster);
 
-      var src = el.getAttribute('data-src-' + lang);
+      var src = el.getAttribute(prefix + 'src-' + lang);
       if (!src || el.getAttribute('src') === src) continue;
       el.setAttribute('src', src);
       if (typeof el.load !== 'function') continue;
@@ -91,6 +94,11 @@
 
   function init() {
     setLang(read(), false);
+    if (document.querySelector('[data-wide-src-tr]')) {
+      narrowScreen.addEventListener('change', function () {
+        applyAttributes(document.documentElement.lang);
+      });
+    }
 
     document.addEventListener('click', function (event) {
       var target = event.target.closest
