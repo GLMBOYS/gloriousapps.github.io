@@ -509,6 +509,8 @@ a {
 }
 
 /* --- Platform & shortcuts ------------------------------------------------- */
+.dc-pro + .dc-split { margin-top: clamp(20px, 2vw, 28px); }
+
 .dc-split {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));

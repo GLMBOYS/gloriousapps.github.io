@@ -101,3 +101,15 @@ html:has(.viewer[open]) { overflow: hidden; }
   html { scroll-behavior: auto; }
   .console-cursor, .status-pulse { animation: none; }
 }
+
+/* The language switch uses the same 880px breakpoint as DraftCalc. */
+@media not all and (max-width: 880px) {
+  .hero-workbench:has(#promo) {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(24px, 3vw, 48px);
+  }
+  .hero-workbench #promo { max-width: none; }
+  #promo .app-art video { width: 100%; aspect-ratio: 16 / 9; }
+  .hero-workbench .app-heading img { width: clamp(74px, 7vw, 106px); }
+  .hero-workbench .app-heading .hero-title { font-size: clamp(2.4rem, 4vw, 3.8rem); }
+}
