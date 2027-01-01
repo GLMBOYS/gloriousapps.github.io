@@ -1,3 +1,4 @@
+import {programs} from './programs.js'
 export const communities = [
   {name:'GLMBOYS', type:'Duyuru kanalı', url:'https://t.me/GLMBOYS'},
   {name:'GLMBOYS Discussing', type:'Tartışma grubu', url:'https://t.me/GLMBOYSdiscussing'}
@@ -14,9 +15,20 @@ export const questions = [
   ['notes','Denemek istediğin bir işlem veya yaşadığın bir sorun var mı?', 'textarea','İsteğe bağlı']
 ]
 
-export function validate(data) {
+export function fields(id){
+  if(id==='mtz')return questions
+  const p=programs[id]
+  return [
+    ['email','Google Play e-posta adresin','email',p.name+' uygulamasını indireceğin Google Play hesabını kullan.'],
+    questions[1],['os','Android sürümü','text','Örneğin Android 15'],
+    ['features','Hangi özellikleri denemek istersin?',p.features,'Birden fazla seçim yapabilirsin.'],
+    questions[6],questions[7]
+  ]
+}
+export function validate(data,id='mtz') {
+  if(!Object.hasOwn(programs,id))return
   const clean = {}
-  for (const [key,,type] of questions) {
+  for (const [key,,type] of fields(id)) {
     let value = data?.[key]
     if (key==='features') {
       if (!Array.isArray(value) || !value.length || value.some(v=>!type.includes(v))) return

@@ -1,57 +1,29 @@
 <!doctype html>
-<html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#060911">
-  <title>HyperOS MTZ Suite | Kapalı Beta Başvurusu</title>
-  <meta name="description" content="MTZ Suite kapalı betasına katıl, HyperOS temalarını kendi cihazında oluştur ve deneyimini paylaş.">
-  <meta property="og:title" content="HyperOS MTZ Suite | Kapalı Beta Başvurusu">
-  <meta property="og:description" content="Telegram üzerinden kapalı beta grubuna başvur.">
-  <meta property="og:image" content="https://glmboys.tr/assets/mtz-suite-icon.png">
-  <meta property="og:url" content="https://glmboys.tr/Beta/">
-  <link rel="icon" href="https://glmboys.tr/assets/mtz-suite-icon.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=DM+Mono&amp;display=swap">
-  <link rel="stylesheet" href="./beta.css?v=mtz1">
-  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
-  <script type="module" src="./app.js"></script>
-</head>
-<body>
-<header>
-  <a href="https://glmboys.tr/"><img src="https://glmboys.tr/assets/glmboys-mark.png" alt="" width="32" height="32">GLMBOYS</a>
-  <span>Beta Center</span>
-</header>
-<main>
-  <section class="hero">
-    <div class="intro">
-      <div class="tag">ANDROID // HYPEROS</div>
-      <div class="title">
-        <img src="https://glmboys.tr/assets/mtz-suite-icon.png" alt="" width="92" height="92">
-        <h1>MTZ <em>Suite</em></h1>
-      </div>
-      <p>Farklı temalardan simgeler, yazı tipleri ve kilit ekranları seçerek kendi temanı oluştur.</p>
-      <a href="https://glmboys.tr/android/mtz-suite/">MTZ Suite’i keşfet ↗</a>
-    </div>
-    <div class="screens">
-      <img src="https://glmboys.tr/assets/mtz-suite/import-tr.webp" alt="MTZ dosyasını içe aktarma">
-      <img src="https://glmboys.tr/assets/mtz-suite/translation-tr.webp?v=105" alt="Tema çevirisi">
-      <img src="https://glmboys.tr/assets/mtz-suite/builder-tr.webp?v=105" alt="Temanı Oluştur ekranında kilit ekranı seçimi">
-    </div>
-  </section>
-  <section class="box" id="gate">
-    <div class="tag">KAPALI BETA · 2 DAKİKA</div>
-    <h2>Topluluklara katıl</h2>
-    <p>Kanala abone ol ve gruba katıl. Botta <b>Başlat</b>’a dokun. İki üyeliğin de doğrulanınca form açılır.</p>
-    <div id="links"></div>
-    <a id="launch" href="https://t.me/GLMBOYSBetaBot?start=mtz"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 3 2 11q-2 1 0 2l5 1.6L18 7 9.5 16l7.7 5q1.4.6 1.8-1L22 4q.2-1.4-1-1Z"/></svg>Telegram’da başvur</a>
-  </section>
-  <section class="box" id="apply" hidden>
-    <div class="tag">KAPALI BETA · 2 DAKİKA</div>
-    <h2>MTZ Suite başvurusu</h2>
-    <p>Beta sürümünde bir hatayla karşılaşırsan hangi adımları izlediğini ve ne olduğunu bizimle paylaş.</p>
-    <form id="form" method="dialog"></form>
-  </section>
-  <p role="status" id="message"></p>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060911">
+<title>GLMBOYS Beta Center</title>
+<meta name="description" content="GLMBOYS uygulamalarının kapalı beta programlarına katıl.">
+<meta property="og:title" content="GLMBOYS Beta Center">
+<meta property="og:image" content="https://glmboys.tr/assets/glmboys-mark.png">
+<meta property="og:url" content="https://glmboys.tr/Beta/">
+<link rel="icon" href="https://glmboys.tr/assets/glmboys-mark.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=DM+Mono&amp;display=swap">
+<link rel="stylesheet" href="./beta.css?v=2">
+<script>if(new URLSearchParams(location.search).get("via")==="keyboard")location.replace("./mtz-suite/"+location.search+location.hash)</script>
+</head><body data-program="" style="--cyan:#00f2fe">
+<header><a href="/"><img src="https://glmboys.tr/assets/glmboys-mark.png" alt="" width="32" height="32">GLMBOYS</a>
+<a href="./"><span>Beta Center</span></a></header>
+<main class="hub">
+  <div class="tag">ANDROID // KAPALI BETA</div>
+  <h1>Beta <em>Center</em></h1>
+  <p>Test etmek istediğin uygulamayı seç. Başvurunu Telegram’da tamamla.</p>
+  <div class="cards"><a class="box card" href="./mtz-suite/" style="--cyan:#00f2fe">
+    <div class="title"><img src="https://glmboys.tr/assets/mtz-suite-icon.png" alt="" width="86" height="86"><div><div class="tag">HYPEROS</div><h2>MTZ Suite</h2></div></div>
+    <p>Farklı temalardan simgeler, yazı tipleri ve kilit ekranları seçerek kendi temanı oluştur.</p><div class="screens"><img src="https://glmboys.tr/assets/mtz-suite/import-tr.webp" alt=""><img src="https://glmboys.tr/assets/mtz-suite/translation-tr.webp?v=105" alt=""><img src="https://glmboys.tr/assets/mtz-suite/builder-tr.webp?v=105" alt=""></div><div class="go">Başvuru sayfası <span>→</span></div></a>
+<a class="box card" href="./draftcalc/" style="--cyan:#ffb85e">
+    <div class="title"><img src="https://glmboys.tr/assets/draftcalc/draftcalc-icon.png" alt="" width="86" height="86"><div><div class="tag">ÖLÇÜM VE ÇİZİM</div><h2>DraftCalc</h2></div></div>
+    <p>Sahada ölçü al, planını çiz ve ölçülendirdiğin fotoğrafları paylaş.</p><div class="screens"><img src="https://glmboys.tr/assets/draftcalc/calculator-tr.webp" alt=""><img src="https://glmboys.tr/assets/draftcalc/photo-tr.webp" alt=""><img src="https://glmboys.tr/assets/draftcalc/survey-tr.webp" alt=""></div><div class="go">Başvuru sayfası <span>→</span></div></a></div>
 </main>
-</body>
-</html>
+</body></html>

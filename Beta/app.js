@@ -1,4 +1,5 @@
-import {questions,communities,validate} from './questions.js'
+import {fields,communities,validate} from './questions.js?v=2'
+const program=document.body.dataset.program||'mtz'
 const $=id=>document.getElementById(id)
 const tg=window.Telegram?.WebApp
 tg?.ready()
@@ -16,7 +17,7 @@ communities.forEach(c=>{
   return add(a,'span','Katıl ↗')
 })
 const form=$('form')
-for(const [name,title,type,hint] of questions){
+for(const [name,title,type,hint] of fields(program)){
   const multi=name==='features'
   const wrap=add(form,multi?'fieldset':'label','')
   add(wrap,multi?'legend':'b',title)
@@ -43,10 +44,10 @@ const submit=add(form,'button',local?'Önizlemeyi tamamla':'Başvuruyu Telegram�
 form.onsubmit=e=>{
   e.preventDefault()
   const fd=new FormData(form)
-  const data=validate({...Object.fromEntries(fd),features:fd.getAll('features')})
+  const data=validate({...Object.fromEntries(fd),features:fd.getAll('features')},program)
   const say=text=>{ $('message').textContent=text; $('message').scrollIntoView({block:'center'}) }
   if(!data)return say('E-posta adresini ve diğer alanları kontrol et. En az bir özellik seç.')
-  const payload=JSON.stringify(data)
+  const payload=JSON.stringify({...data,program})
   if(new TextEncoder().encode(payload).length>4096)return say('Yanıtlarını biraz kısaltıp tekrar dene.')
   if(local)return say('Önizleme tamamlandı. Başvuru kaydedilmedi.')
   if(!keyboard)return say('Formu botun sohbetindeki düğmeden aç.')
